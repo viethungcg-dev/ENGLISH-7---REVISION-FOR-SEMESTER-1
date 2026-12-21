@@ -1,0 +1,2069 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="artifact-type" content="tool">
+<meta name="design-style" content="briefing">
+<title>ÔN TẬP HỌC KỲ 1 – Tiếng Anh lớp 7</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --background: #faf9f5;
+  --surface-container-low: #ffffff;
+  --surface-container: #f1efe8;
+  --surface-container-high: #e6e2d6;
+
+  --on-surface: #17181a;
+  --on-surface-variant: #56585c;
+
+  --outline: #17181a;
+  --outline-variant: #dedad0;
+
+  --primary: #17181a;
+  --on-primary: #faf9f5;
+  --primary-container: #f2b705;
+  --on-primary-container: #17181a;
+  --secondary: #1f4e5f;
+  --tertiary: #785008;
+  --error: #b42318;
+  --on-error: #ffffff;
+
+  --positive: #1f6e4a;
+  --positive-bg: #e7f4ed;
+  --error-bg: #fdeceb;
+  --warning: #9a6700;
+  --warning-bg: #fef6e0;
+  --focus: #1f4e5f;
+
+  --data-1: #1f4e5f;
+  --data-2: #d99000;
+  --data-3: #2b6e52;
+  --data-4: #b84a39;
+  --data-context: #c4bfb2;
+
+  --font-headline: 'Source Serif 4', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-label: 'Geist Mono', monospace;
+
+  --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+  --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+  --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+  --label-size: 0.75rem;
+
+  --rounded: 0.25rem;
+  --rounded-lg: 0.375rem;
+  --rounded-full: 0.25rem;
+
+  --section-rule: 1.5px solid var(--outline);
+  --card-border: 1px solid var(--outline-variant);
+  --badge-radius: 2px;
+  --heading-tracking: -0.02em;
+  --label-tracking: 0.06em;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  overflow-x: clip;
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.6;
+}
+body.font-sm { --body-size: 0.875rem; }
+body.font-md { --body-size: 1rem; }
+body.font-lg { --body-size: 1.125rem; }
+
+header { position: static !important; }
+button, input, select, textarea { font-family: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.app-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: var(--space-lg);
+}
+
+.masthead {
+  border-bottom: var(--section-rule);
+  padding-bottom: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.dossier-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  border-bottom: var(--section-rule);
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+.dossier-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+.dossier-pill {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: var(--label-tracking);
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--badge-radius);
+}
+.dossier-meta {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+}
+
+.masthead-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: var(--space-lg);
+  align-items: end;
+}
+
+.main-title {
+  font-family: var(--font-headline);
+  font-size: var(--display-size);
+  font-weight: 700;
+  letter-spacing: var(--heading-tracking);
+  line-height: 1.12;
+  margin: 0 0 var(--space-xs) 0;
+  color: var(--on-surface);
+}
+.teacher-line {
+  font-family: var(--font-body);
+  font-size: var(--subhead-size);
+  font-weight: 600;
+  color: var(--secondary);
+  margin: 0 0 var(--space-md) 0;
+}
+
+.student-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  align-items: end;
+}
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  min-width: 210px;
+  flex: 1 1 220px;
+}
+.field-label {
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--on-surface);
+}
+.text-input, .select-input {
+  height: 44px;
+  padding: 0 var(--space-md);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--rounded);
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  font-size: 0.95rem;
+  transition: border-color var(--dur-micro) var(--ease-out);
+}
+.text-input:hover, .select-input:hover { border-color: var(--outline); }
+
+.header-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  align-items: stretch;
+}
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-sm);
+}
+.kpi-tile {
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-sm) var(--space-md);
+}
+.kpi-label {
+  font-family: var(--font-label);
+  font-size: 0.7rem;
+  color: var(--on-surface-variant);
+  display: block;
+}
+.kpi-value {
+  font-family: var(--font-headline);
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--on-surface);
+}
+
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  min-height: 44px;
+  padding: 0 var(--space-md);
+  border-radius: var(--rounded);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.btn-primary:hover { background: var(--secondary); }
+.btn-secondary {
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  border-color: var(--outline-variant);
+}
+.btn-secondary:hover { background: var(--surface-container); border-color: var(--outline); }
+.btn-gold {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  border-color: var(--outline);
+}
+.btn-gold:hover { background: var(--surface-container-high); }
+.btn-sm {
+  min-height: 36px;
+  padding: 0 var(--space-sm);
+  font-size: 0.82rem;
+}
+
+.workspace-grid {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: var(--space-lg);
+  align-items: start;
+}
+.workspace-grid * { min-width: 0; }
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  position: sticky;
+  top: var(--space-md);
+}
+
+.panel-card {
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-md);
+}
+.panel-stone {
+  background: var(--surface-container);
+  border-top: var(--section-rule);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-md);
+}
+
+.panel-heading {
+  font-family: var(--font-headline);
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin: 0 0 var(--space-sm) 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.toc-major {
+  margin-top: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--outline-variant);
+}
+.toc-major:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+.toc-major-title {
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: var(--space-xs);
+  display: flex;
+  justify-content: space-between;
+}
+
+.toc-item {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--rounded);
+  padding: var(--space-xs) var(--space-sm);
+  min-height: 44px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  color: var(--on-surface);
+  font-size: 0.875rem;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+.toc-item:hover { background: var(--surface-container); }
+.toc-item.is-active {
+  background: var(--surface-container);
+  border-color: var(--outline);
+  font-weight: 700;
+}
+.toc-badge {
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  padding: 0.12rem 0.4rem;
+  border-radius: var(--badge-radius);
+  background: var(--surface-container-high);
+  color: var(--on-surface);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.toc-badge.is-done {
+  background: var(--positive-bg);
+  color: var(--positive);
+}
+
+.personalize-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  min-height: 38px;
+  font-size: 0.85rem;
+}
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+.summary-table th, .summary-table td {
+  padding: var(--space-xs) var(--space-xs);
+  border-bottom: 1px solid var(--outline-variant);
+  text-align: left;
+}
+.summary-table th {
+  font-family: var(--font-label);
+  font-size: 0.7rem;
+  color: var(--on-surface-variant);
+  border-bottom: var(--section-rule);
+}
+.summary-table td.num, .summary-table th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.content-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.section-header-card {
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-top: 3px solid var(--outline);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+}
+.section-title {
+  font-family: var(--font-headline);
+  font-size: var(--headline-size);
+  font-weight: 700;
+  margin: 0 0 var(--space-xs) 0;
+}
+.section-desc {
+  color: var(--secondary);
+  font-weight: 600;
+  margin: 0 0 var(--space-md) 0;
+}
+
+.toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--outline-variant);
+}
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+.chip-btn {
+  min-height: 36px;
+  padding: 0 var(--space-sm);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--rounded);
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.chip-btn.is-active {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--primary);
+}
+
+.passage-card {
+  background: var(--surface-container);
+  border: var(--card-border);
+  border-left: 4px solid var(--secondary);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+}
+.passage-title {
+  font-family: var(--font-headline);
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin: 0 0 var(--space-sm) 0;
+  color: var(--on-surface);
+}
+.passage-body {
+  font-size: var(--body-size);
+  line-height: 1.68;
+  max-width: 72ch;
+  white-space: pre-line;
+}
+
+.question-card {
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  transition: border-color var(--dur-short) var(--ease-out);
+}
+.question-card.is-correct { border-left: 4px solid var(--positive); }
+.question-card.is-wrong { border-left: 4px solid var(--error); }
+
+.q-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+.q-index {
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+.q-status {
+  font-family: var(--font-label);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: var(--badge-radius);
+}
+.q-status.ok { background: var(--positive-bg); color: var(--positive); }
+.q-status.err { background: var(--error-bg); color: var(--error); }
+.q-status.pending { background: var(--surface-container); color: var(--on-surface-variant); }
+
+.q-prompt {
+  font-size: var(--body-size);
+  font-weight: 600;
+  margin: 0 0 var(--space-md) 0;
+  white-space: pre-line;
+}
+.q-prompt u, .opt-btn u {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-sm);
+}
+.opt-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-height: 44px;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--rounded);
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  text-align: left;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+}
+.opt-btn:hover { background: var(--surface-container); border-color: var(--outline); }
+.opt-btn.is-selected {
+  background: var(--surface-container-high);
+  border-color: var(--outline);
+  font-weight: 700;
+}
+.opt-btn.is-right {
+  background: var(--positive-bg);
+  border-color: var(--positive);
+  color: var(--positive);
+  font-weight: 700;
+}
+.opt-btn.is-wrong {
+  background: var(--error-bg);
+  border-color: var(--error);
+  color: var(--error);
+  font-weight: 700;
+}
+.opt-letter {
+  font-family: var(--font-label);
+  font-weight: 700;
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--badge-radius);
+  background: var(--surface-container);
+  flex-shrink: 0;
+}
+
+.write-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+.write-prefix {
+  font-weight: 600;
+  color: var(--secondary);
+  font-size: 0.95rem;
+}
+.write-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: end;
+}
+.write-input {
+  flex: 1 1 280px;
+  min-height: 44px;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--rounded);
+  font-size: 0.95rem;
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+}
+
+.explain-box {
+  margin-top: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--rounded);
+  border-left: 3px solid var(--secondary);
+  background: var(--surface-container);
+  font-size: 0.92rem;
+}
+.explain-box.is-ok { border-left-color: var(--positive); background: var(--positive-bg); }
+.explain-box.is-err { border-left-color: var(--error); background: var(--error-bg); }
+.explain-title {
+  font-weight: 700;
+  margin-bottom: var(--space-xs);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.inline-banner {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--rounded);
+  background: var(--warning-bg);
+  color: var(--warning);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: var(--space-xs);
+  display: none;
+}
+.inline-banner.is-visible { display: block; }
+
+.pager-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding-top: var(--space-md);
+  border-top: var(--section-rule);
+}
+
+.mobile-toc-btn { display: none; }
+
+@media (max-width: 960px) {
+  .masthead-grid { grid-template-columns: 1fr; }
+  .workspace-grid { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+}
+@media (max-width: 640px) {
+  .app-shell { padding: var(--space-sm); }
+  .options-grid { grid-template-columns: 1fr; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .mobile-toc-btn { display: inline-flex; }
+  .sidebar.is-collapsed-mobile .toc-panel { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body class="font-md">
+<div class="app-shell">
+  <header class="masthead">
+    <div class="dossier-bar">
+      <div class="dossier-left">
+        <span class="dossier-pill">HỒ SƠ ÔN TẬP</span>
+        <span class="dossier-meta">GLOBAL SUCCESS 7 · HỌC KỲ 1 · 406 CÂU TƯƠNG TÁC</span>
+      </div>
+      <div class="dossier-meta" id="sync-status">Sẵn sàng lưu tiến độ tự động</div>
+    </div>
+
+    <div class="masthead-grid">
+      <div>
+        <h1 class="main-title">ÔN TẬP HỌC KỲ 1 – Tiếng Anh lớp 7</h1>
+        <p class="teacher-line">Teacher: Mr. Althenstan Tran</p>
+        <div class="student-box">
+          <div class="field-group">
+            <label class="field-label" for="student-name">Họ và tên học sinh</label>
+            <input id="student-name" class="text-input" type="text" placeholder="Nhập họ tên học sinh..." oninput="onStudentInfoChange()">
+          </div>
+          <div class="field-group" style="max-width: 180px;">
+            <label class="field-label" for="student-class">Lớp</label>
+            <input id="student-class" class="text-input" type="text" placeholder="VD: 7A1" oninput="onStudentInfoChange()">
+          </div>
+        </div>
+        <div id="export-notice" class="inline-banner"></div>
+      </div>
+
+      <div class="header-actions">
+        <div class="kpi-strip">
+          <div class="kpi-tile">
+            <span class="kpi-label">TIẾN ĐỘ CHUNG</span>
+            <span class="kpi-value" id="kpi-done">0 / 406</span>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">SỐ CÂU ĐÚNG</span>
+            <span class="kpi-value" id="kpi-correct">0</span>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">ĐIỂM QUY ĐỔI</span>
+            <span class="kpi-value" id="kpi-score">0.0</span>
+          </div>
+        </div>
+        <div class="action-row">
+          <button type="button" class="btn btn-secondary mobile-toc-btn" onclick="toggleMobileToc()">Mục lục bài tập</button>
+          <button type="button" class="btn btn-gold" onclick="exportExcelReport()">Tải file Excel kết quả (.csv)</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace-grid">
+    <aside class="sidebar" id="sidebar">
+      <section class="panel-card toc-panel">
+        <h2 class="panel-heading">Mục lục bài tập</h2>
+        <div id="toc-container"></div>
+      </section>
+
+      <section class="panel-stone">
+        <h2 class="panel-heading">Cá nhân hóa học tập</h2>
+        <div class="personalize-grid">
+          <div class="field-group">
+            <label class="field-label" for="pref-mode">Chế độ chấm &amp; giải thích</label>
+            <select id="pref-mode" class="select-input" onchange="onPrefChange()">
+              <option value="instant">Chấm &amp; giải thích ngay từng câu</option>
+              <option value="exam">Tự làm xong mới bấm Kiểm tra mục</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="pref-font">Cỡ chữ hiển thị</label>
+            <select id="pref-font" class="select-input" onchange="onPrefChange()">
+              <option value="sm">Nhỏ (gọn màn hình)</option>
+              <option value="md" selected>Vừa (tiêu chuẩn)</option>
+              <option value="lg">Lớn (dễ đọc)</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="pref-goal">Mục tiêu điểm số (%)</label>
+            <input id="pref-goal" class="text-input" type="number" min="10" max="100" step="5" value="80" oninput="onPrefChange()">
+          </div>
+          <div class="toggle-row">
+            <label for="pref-hints">Hiện gợi ý trước khi làm bài viết</label>
+            <input id="pref-hints" type="checkbox" checked onchange="onPrefChange()">
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="reset-btn" onclick="resetProgress(this)">Xóa toàn bộ bài làm</button>
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2 class="panel-heading">Tổng hợp theo mục lớn</h2>
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>Mục lớn</th>
+              <th class="num">Đã làm</th>
+              <th class="num">Đúng</th>
+              <th class="num">%</th>
+            </tr>
+          </thead>
+          <tbody id="major-summary-body"></tbody>
+        </table>
+      </section>
+    </aside>
+
+    <section class="content-column" aria-live="polite">
+      <div class="section-header-card">
+        <div class="dossier-bar" style="margin-bottom: var(--space-sm);">
+          <span class="dossier-pill" id="sec-major-pill">I. LEXICO – GRAMMAR</span>
+          <span class="dossier-meta" id="sec-progress-meta">0 / 30 câu đã hoàn thành</span>
+        </div>
+        <h2 class="section-title" id="sec-title">1. Pronunciation (30 câu)</h2>
+        <p class="section-desc" id="sec-instruction">Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.</p>
+
+        <div class="toolbar-row">
+          <div class="filter-chips">
+            <button type="button" class="chip-btn is-active" data-filter="all" onclick="setQuestionFilter('all')">Tất cả</button>
+            <button type="button" class="chip-btn" data-filter="todo" onclick="setQuestionFilter('todo')">Chưa làm</button>
+            <button type="button" class="chip-btn" data-filter="wrong" onclick="setQuestionFilter('wrong')">Làm sai</button>
+          </div>
+          <div style="display:flex; gap: var(--space-xs); flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" id="grade-section-btn" style="display:none;" onclick="gradeCurrentSection()">Kiểm tra mục này</button>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="exportExcelReport()">Xuất Excel (.csv)</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="questions-container" class="content-column"></div>
+
+      <div class="pager-row">
+        <button type="button" class="btn btn-secondary" id="prev-sec-btn" onclick="navigateSection(-1)">← Mục trước</button>
+        <span class="dossier-meta" id="pager-info">Mục 1 / 8</span>
+        <button type="button" class="btn btn-primary" id="next-sec-btn" onclick="navigateSection(1)">Mục tiếp theo →</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<api-shim></api-shim>
+<script>
+// === DỮ LIỆU ĐẦY ĐỦ 8 MỤC (406 CÂU) ===
+const PRON_QS = [
+  [`1`,[`<u>a</u>way`,`<u>a</u>gain`,`<u>a</u>pple`,`<u>a</u>bout`],2,`Chữ "a" trong apple đọc là /æ/, còn away, again, about đọc là /ə/.`],
+  [`2`,[`w<u>or</u>ld`,`h<u>or</u>se`,`w<u>or</u>k`,`w<u>or</u>m`],1,`Cụm "or" trong horse đọc là /ɔː/, còn world, work, worm đọc là /ɜː/.`],
+  [`3`,[`p<u>ur</u>e`,`t<u>ur</u>n`,`b<u>ur</u>n`,`n<u>ur</u>se`],0,`Cụm "ur" trong pure đọc là /jʊə/, còn turn, burn, nurse đọc là /ɜː/.`],
+  [`4`,[`<u>f</u>ish`,`o<u>f</u>`,`<u>f</u>it`,`<u>f</u>ood`],1,`Chữ "f" trong of đọc là /v/, còn fish, fit, food đọc là /f/.`],
+  [`5`,[`<u>v</u>ery`,`<u>v</u>isit`,`<u>v</u>an`,`<u>f</u>an`],3,`Chữ "f" trong fan đọc là /f/, còn very, visit, van đọc là /v/.`],
+  [`6`,[`lea<u>v</u>e`,`li<u>f</u>e`,`lea<u>f</u>`,`sa<u>f</u>e`],0,`Chữ "v" trong leave đọc là /v/, còn life, leaf, safe đọc là /f/.`],
+  [`7`,[`play<u>ed</u>`,`wash<u>ed</u>`,`cook<u>ed</u>`,`help<u>ed</u>`],0,`Đuôi -ed sau nguyên âm /eɪ/ ở played đọc là /d/; sau /ʃ, k, p/ đọc là /t/.`],
+  [`8`,[`call<u>ed</u>`,`clean<u>ed</u>`,`want<u>ed</u>`,`open<u>ed</u>`],2,`Đuôi -ed sau âm /t/ ở wanted đọc là /ɪd/, còn lại đọc là /d/.`],
+  [`9`,[`plant<u>ed</u>`,`need<u>ed</u>`,`work<u>ed</u>`,`visit<u>ed</u>`],2,`Đuôi -ed sau âm /k/ ở worked đọc là /t/, còn planted, needed, visited đọc là /ɪd/.`],
+  [`10`,[`look<u>ed</u>`,`miss<u>ed</u>`,`enjoy<u>ed</u>`,`stopp<u>ed</u>`],2,`Đuôi -ed sau nguyên âm /ɔɪ/ ở enjoyed đọc là /d/, các từ còn lại đọc là /t/.`],
+  [`11`,[`<u>sh</u>op`,`<u>sh</u>ip`,`<u>sh</u>ow`,`vi<u>si</u>on`],3,`Cụm "si" trong vision đọc là /ʒ/, còn "sh" trong shop, ship, show đọc là /ʃ/.`],
+  [`12`,[`vi<u>si</u>on`,`mea<u>s</u>ure`,`plea<u>s</u>ure`,`<u>sh</u>e`],3,`Cụm "sh" trong she đọc là /ʃ/, còn vision, measure, pleasure đọc là /ʒ/.`],
+  [`13`,[`sta<u>ti</u>on`,`ac<u>ti</u>on`,`deci<u>si</u>on`,`na<u>ti</u>on`],2,`Cụm "si" trong decision đọc là /ʒ/, còn "ti" trong station, action, nation đọc là /ʃ/.`],
+  [`14`,[`<u>sh</u>oe`,`u<u>s</u>ual`,`<u>sh</u>are`,`<u>sh</u>ort`],1,`Chữ "s" trong usual đọc là /ʒ/, còn "sh" trong shoe, share, short đọc là /ʃ/.`],
+  [`15`,[`televi<u>si</u>on`,`musi<u>ci</u>an`,`vi<u>si</u>on`,`deci<u>si</u>on`],1,`Cụm "ci" trong musician đọc là /ʃ/, còn "si" trong các từ kia đọc là /ʒ/.`],
+  [`16`,[`<u>sh</u>ape`,`<u>s</u>ure`,`<u>sh</u>y`,`trea<u>s</u>ure`],3,`Chữ "s" trong treasure đọc là /ʒ/, còn shape, sure, shy đọc là /ʃ/.`],
+  [`17`,[`<u>sh</u>eep`,`bei<u>g</u>e`,`occa<u>si</u>on`,`plea<u>s</u>ure`],0,`Cụm "sh" trong sheep đọc là /ʃ/, còn beige, occasion, pleasure đọc là /ʒ/.`],
+  [`18`,[`p<u>or</u>k`,`n<u>o</u>t`,`h<u>o</u>t`,`p<u>o</u>t`],0,`Cụm "or" trong pork đọc là /ɔː/, còn "o" trong not, hot, pot đọc là /ɒ/.`],
+  [`19`,[`f<u>or</u>k`,`sp<u>or</u>t`,`sh<u>or</u>t`,`st<u>o</u>p`],3,`Chữ "o" trong stop đọc là /ɒ/, còn "or" trong fork, sport, short đọc là /ɔː/.`],
+  [`20`,[`b<u>o</u>x`,`cl<u>o</u>ck`,`d<u>o</u>g`,`s<u>aw</u>`],3,`Cụm "aw" trong saw đọc là /ɔː/, còn "o" trong box, clock, dog đọc là /ɒ/.`],
+  [`21`,[`t<u>au</u>ght`,`c<u>au</u>ght`,`l<u>o</u>t`,`s<u>au</u>ce`],2,`Chữ "o" trong lot đọc là /ɒ/, còn "au" trong taught, caught, sauce đọc là /ɔː/.`],
+  [`22`,[`l<u>o</u>ck`,`r<u>o</u>ck`,`w<u>al</u>k`,`s<u>o</u>ck`],2,`Cụm "al" trong walk đọc là /ɔː/, còn "o" trong lock, rock, sock đọc là /ɒ/.`],
+  [`23`,[`p<u>o</u>t`,`fl<u>oor</u>`,`m<u>ore</u>`,`d<u>oor</u>`],0,`Chữ "o" trong pot đọc là /ɒ/, còn floor, more, door đọc là /ɔː/.`],
+  [`24`,[`h<u>or</u>n`,`t<u>o</u>p`,`h<u>o</u>p`,`sh<u>o</u>p`],0,`Cụm "or" trong horn đọc là /ɔː/, còn "o" trong top, hop, shop đọc là /ɒ/.`],
+  [`25`,[`<u>j</u>am`,`<u>ch</u>eese`,`<u>ch</u>air`,`<u>ch</u>ild`],0,`Chữ "j" trong jam đọc là /dʒ/, còn "ch" trong cheese, chair, child đọc là /tʃ/.`],
+  [`26`,[`<u>j</u>ump`,`<u>j</u>ob`,`<u>ch</u>eap`,`<u>j</u>uice`],2,`Cụm "ch" trong cheap đọc là /tʃ/, còn "j" trong jump, job, juice đọc là /dʒ/.`],
+  [`27`,[`tea<u>ch</u>er`,`lun<u>ch</u>`,`a<u>g</u>e`,`ma<u>tch</u>`],2,`Chữ "g" trong age đọc là /dʒ/, còn teacher, lunch, match đọc là /tʃ/.`],
+  [`28`,[`<u>g</u>iant`,`<u>g</u>ym`,`<u>g</u>entle`,`<u>ch</u>erry`],3,`Cụm "ch" trong cherry đọc là /tʃ/, còn "g" trong giant, gym, gentle đọc là /dʒ/.`],
+  [`29`,[`<u>ch</u>icken`,`<u>ch</u>oose`,`<u>g</u>em`,`<u>ch</u>alk`],2,`Chữ "g" trong gem đọc là /dʒ/, còn "ch" trong chicken, choose, chalk đọc là /tʃ/.`],
+  [`30`,[`ju<u>dg</u>e`,`bri<u>dg</u>e`,`e<u>dg</u>e`,`ca<u>tch</u>`],3,`Cụm "tch" trong catch đọc là /tʃ/, còn "dg" trong judge, bridge, edge đọc là /dʒ/.`]
+];
+
+const VOCAB_QS = [
+  [`My brother usually ____ models after school.`,[`make`,`makes`,`making`,`made`],1,`Chủ ngữ số ít "My brother" + trạng từ "usually" → thì hiện tại đơn, thêm -s: makes.`],
+  [`Lan enjoys ____ pictures of flowers.`,[`takes`,`taking`,`took`,`take`],1,`Sau động từ chỉ sở thích "enjoy" dùng V-ing → taking.`],
+  [`Our art lesson ____ at nine every Saturday.`,[`starting`,`starts`,`started`,`start`],1,`Lịch trình cố định ("every Saturday") với chủ ngữ số ít "Our art lesson" dùng hiện tại đơn: starts.`],
+  [`Do you collect stamps? – ____`,[`Yes, I did.`,`Yes, I do.`,`Yes, I can collect yesterday.`,`Yes, I am.`],1,`Câu hỏi Yes/No với trợ động từ "Do you...?" → trả lời "Yes, I do.".`],
+  [`My sister doesn't ____ horse riding.`,[`likes`,`like`,`liked`,`liking`],1,`Sau trợ động từ phủ định "doesn't" dùng động từ nguyên mẫu không "to": like.`],
+  [`Gardening helps children become more ____.`,[`patiently`,`patients`,`patient`,`patience`],2,`Sau "become more" cần tính từ: patient (kiên nhẫn).`],
+  [`We often ____ judo at the sports centre.`,[`play`,`make`,`collect`,`do`],3,`Cụm cố định với võ thuật/môn cá nhân không dùng bóng: do judo.`],
+  [`The sun ____ in the west.`,[`sets`,`setting`,`setted`,`seting`],0,`Sự thật hiển nhiên dùng thì hiện tại đơn; chủ ngữ "The sun" số ít → sets.`],
+  [`What is your favourite ____? – Making models.`,[`hobby`,`concert`,`dish`,`health`],0,`Câu trả lời "Making models" (làm mô hình) là một sở thích → hobby.`],
+  [`Minh hates ____ computer games.`,[`plays`,`played`,`playing`,`play`],2,`Sau "hate" (ghét) thường dùng V-ing → playing.`],
+  [`My mum and I ____ the same hobby.`,[`shares`,`sharing`,`share`,`to share`],2,`Chủ ngữ số nhiều "My mum and I" ở hiện tại đơn → động từ nguyên thể: share.`],
+  [`Wear a hat to avoid ____ when you go out in strong sunshine.`,[`concerts`,`stamps`,`sunburn`,`broth`],2,`Đội mũ dưới nắng gắt để tránh bị cháy nắng → sunburn.`],
+  [`You ____ wash your hands before eating.`,[`shouldn't`,`are`,`should`,`didn't yesterday`],2,`Lời khuyên tích cực nên làm trước khi ăn → should (nên).`],
+  [`Which is a simple sentence?`,[`I like tea, but he likes juice.`,`I was tired, so I rested.`,`I read, and my sister sings.`,`My dad walks to work.`],3,`Câu đơn chỉ có 1 mệnh đề độc lập (S + V): "My dad walks to work."; 3 câu kia là câu ghép.`],
+  [`My eyes are tired. – ____`,[`Take a short break from the screen.`,`I prefer folk music.`,`Congratulations!`,`It costs ten thousand dong.`],0,`Đáp lại lời than mỏi mắt bằng lời khuyên phù hợp: Take a short break from the screen.`],
+  [`Fruit and vegetables provide us ____ vitamins.`,[`with`,`on`,`from`,`at`],0,`Cấu trúc cố định: provide somebody with something (cung cấp cho ai cái gì).`],
+  [`My parents often ____ cycling at weekends.`,[`do`,`make`,`go`,`collect`],2,`Cụm cố định cho hoạt động ngoài trời đuôi -ing: go cycling (đi đạp xe).`],
+  [`We should get ____ sleep every night.`,[`a few`,`many`,`enough`,`an`],2,`"sleep" là danh từ không đếm được; nghĩa phù hợp là "ngủ đủ giấc" → enough sleep.`],
+  [`My sister never ____ soft drinks at breakfast.`,[`drink`,`drinking`,`drinks`,`to drink`],2,`Thói quen ở hiện tại ("never") với chủ ngữ số ít "My sister" → drinks.`],
+  [`Tofu and fish are examples of ____.`,[`paintings`,`instruments`,`food`,`school facilities`],2,`Đậu phụ (tofu) và cá (fish) là ví dụ của đồ ăn → food.`],
+  [`My room looks clean ____ tidy.`,[`when`,`because`,`and`,`so that`],2,`Nối hai tính từ cùng chiều tích cực "clean" và "tidy" dùng liên từ "and".`],
+  [`Reading in ____ light can make your eyes tired.`,[`gifted`,`boneless`,`dim`,`traditional`],2,`Đọc sách dưới ánh sáng yếu/mờ dễ hại mắt → dim light.`],
+  [`Last Sunday, our class ____ trees in the school garden.`,[`planting`,`planted`,`plants`,`plant`],1,`Dấu hiệu quá khứ "Last Sunday" → động từ chia quá khứ đơn: planted.`],
+  [`We ____ old books to children in a village yesterday.`,[`donates`,`donated`,`donating`,`donate`],1,`Dấu hiệu quá khứ "yesterday" → thì quá khứ đơn: donated.`],
+  [`Did your club clean the park last week? – Yes, it ____.`,[`was`,`does`,`did`,`is`],2,`Câu hỏi quá khứ đơn bắt đầu bằng "Did...?" → trả lời ngắn "Yes, it did.".`],
+  [`They didn't ____ litter near the river yesterday.`,[`picking up`,`picked up`,`pick up`,`picks up`],2,`Sau trợ động từ phủ định quá khứ "didn't" dùng động từ nguyên mẫu: pick up.`],
+  [`Our volunteers ____ English to young children last summer.`,[`teaches`,`taught`,`teaching`,`teach`],1,`Dấu hiệu quá khứ "last summer" → quá khứ bất quy tắc của "teach" là taught.`],
+  [`We visited a nursing ____ to talk to older people.`,[`dish`,`theatre`,`home`,`gallery`],2,`Cụm danh từ cố định: nursing home (viện dưỡng lão).`],
+  [`We helped clean the street. – ____`,[`It's on the wall.`,`How much is it?`,`I'm sorry to hear that.`,`Wonderful work!`],3,`Khen ngợi hoạt động tình nguyện tốt đẹp → Wonderful work! (Làm tốt lắm!).`],
+  [`The students exchanged used paper ____ notebooks.`,[`on`,`of`,`for`,`with`],2,`Cụm cố định: exchange A for B (đổi A lấy B).`],
+  [`I ____ a postcard for an elderly neighbour last night.`,[`make`,`made`,`makes`,`making`],1,`Dấu hiệu quá khứ "last night" → quá khứ của "make" là made.`],
+  [`They collected plastic bottles to ____ them.`,[`compose`,`recycle`,`serve`,`perform`],1,`Thu gom chai nhựa để tái chế → recycle.`],
+  [`Where ____ you go last Saturday?`,[`did`,`are`,`were go`,`do`],0,`Câu hỏi quá khứ đơn với động từ thường "go" mượn trợ động từ "did".`],
+  [`This painting is different ____ the one in the hall.`,[`at`,`of`,`with`,`from`],3,`Cấu trúc so sánh khác biệt: different from.`],
+  [`The guitar is not as ____ as the piano.`,[`most expensive`,`expensive`,`more expensive`,`expensively`],1,`So sánh ngang bằng phủ định: not as + tính từ nguyên mẫu + as → expensive.`],
+  [`My new camera looks ____ yours.`,[`than`,`like`,`from`,`as`],1,`Cấu trúc giống nhau với động từ chỉ giác quan: look like (trông giống như).`],
+  [`I prefer folk music ____ pop music.`,[`from`,`than`,`to`,`as`],2,`Cấu trúc thích cái gì hơn cái gì: prefer A to B.`],
+  [`A person who writes music is a ____.`,[`composer`,`waiter`,`painter`,`visitor`],0,`Người sáng tác nhạc là nhà soạn nhạc → composer.`],
+  [`The students will ____ a show on Friday.`,[`recycle`,`donate`,`perform`,`stew`],2,`Biểu diễn một chương trình → perform a show.`],
+  [`My uncle plays the ____ in a band.`,[`camera case`,`violin`,`exhibition`,`portrait`],1,`Cấu trúc "play the + nhạc cụ" → violin.`],
+  [`This film is as interesting ____ that one.`,[`than`,`like`,`from`,`as`],3,`Cấu trúc so sánh bằng: as + adj + as → as.`],
+  [`We went to an art ____ to see paintings.`,[`playground`,`gallery`,`laboratory`,`canteen`],1,`Nơi trưng bày tranh nghệ thuật là phòng triển lãm tranh → art gallery.`],
+  [`Which do you like better, drawing or singing? – ____`,[`It's at noon.`,`Two litres, please.`,`I prefer drawing.`,`Here you are.`],2,`Hỏi thích hoạt động nào hơn → trả lời lựa chọn: I prefer drawing.`],
+  [`The artist wants to ____ a portrait of her grandmother.`,[`drink`,`compose`,`paint`,`play`],2,`Vẽ chân dung → paint a portrait.`],
+  [`The show was not as long ____ we expected.`,[`from`,`than`,`as`,`like`],2,`Cấu trúc so sánh không bằng: not as + adj + as → as.`],
+  [`A water puppet show is a traditional form of ____.`,[`art`,`medicine`,`food`,`school examination`],0,`Múa rối nước là một loại hình nghệ thuật truyền thống → art.`],
+  [`Let's ____ to the concert this evening.`,[`going`,`go`,`goes`,`went`],1,`Sau cấu trúc rủ rê "Let's + V-nguyên thể" → go.`],
+  [`How about ____ the street painting festival?`,[`visited`,`visits`,`visit`,`visiting`],3,`Sau giới từ trong câu đề nghị "How about + V-ing?" → visiting.`],
+  [`The music room is ____ from the science lab.`,[`different`,`same`,`as`,`like`],0,`Đi với giới từ "from" để chỉ sự khác biệt → different from.`],
+  [`She uses a ____ to take photos of the school.`,[`camera`,`paintbrush`,`violin`,`drum`],0,`Thiết bị để chụp ảnh (take photos) → camera.`],
+  [`The singer gave an excellent ____ last night.`,[`broth`,`ingredient`,`entrance`,`performance`],3,`Danh từ chỉ buổi biểu diễn xuất sắc → performance.`],
+  [`The two pictures are exactly the same. This one is ____ that one.`,[`like`,`larger than`,`different from`,`not like`],0,`Hai bức tranh giống hệt nhau → dùng "like" (giống như).`],
+  [`We enjoy listening ____ classical music.`,[`in`,`at`,`on`,`to`],3,`Động từ cố định đi kèm giới từ: listen to.`],
+  [`My sister is an ____. She makes beautiful drawings.`,[`entrance exam`,`ingredient`,`artist`,`waiter`],2,`Người vẽ tranh đẹp và đi sau mạo từ "an" → artist (họa sĩ).`],
+  [`This is a school concert. The students will ____ on the stage.`,[`donate flour`,`sing`,`stew`,`boil`],1,`Trên sân khấu buổi hòa nhạc, học sinh sẽ hát → sing.`],
+  [`The museum has many valuable works ____ art.`,[`with`,`on`,`for`,`of`],3,`Cụm danh từ cố định: works of art (tác phẩm nghệ thuật).`],
+  [`There is ____ milk in the fridge, enough for one glass.`,[`a few`,`many`,`an`,`some`],3,`"milk" là danh từ không đếm được ở câu khẳng định → dùng some.`],
+  [`We haven't got ____ eggs for the recipe.`,[`any`,`much`,`a`,`an`],0,`Câu phủ định "haven't got" + danh từ đếm được số nhiều "eggs" → dùng any.`],
+  [`How ____ apples do we need for the pie?`,[`many`,`often`,`much`,`long`],0,`"apples" là danh từ đếm được số nhiều → hỏi số lượng dùng How many.`],
+  [`How ____ water is there in the bottle?`,[`old`,`much`,`far`,`many`],1,`"water" là danh từ không đếm được → hỏi lượng dùng How much.`],
+  [`I'd like a ____ of noodles, please.`,[`sheet`,`pair`,`bowl`,`bar`],2,`Đơn vị đựng mì/phở là bát/tô → a bowl of noodles.`],
+  [`The main ____ of this soup are chicken and vegetables.`,[`ingredients`,`performances`,`instruments`,`facilities`],0,`Thịt gà và rau củ là thành phần nguyên liệu chính của súp → ingredients.`],
+  [`How much is a cup of tea? – ____`,[`I like art.`,`It's 10,000 dong.`,`Two cups of tea.`,`It's on Monday.`],1,`Hỏi giá tiền "How much is...?" → trả lời giá: It's 10,000 dong.`],
+  [`There are only two carrots left. We need to buy ____ more.`,[`an`,`much`,`some`,`a`],2,`Câu khẳng định với danh từ số nhiều "carrots" → dùng some.`],
+  [`The restaurant serves delicious beef noodle ____.`,[`soup`,`theatre`,`portrait`,`exam`],0,`Cụm món ăn: beef noodle soup (phở bò).`],
+  [`Please put a ____ of salt into the soup.`,[`slice`,`teaspoon`,`sheet`,`pair`],1,`Đơn vị đo muối khi nấu ăn → a teaspoon of salt (một thìa cà phê muối).`],
+  [`I need two ____ of mineral water for the picnic.`,[`pairs`,`slices`,`bars`,`bottles`],3,`Đơn vị đựng nước khoáng → bottles (hai chai nước khoáng).`],
+  [`There isn't ____ sugar in the jar; it is completely empty.`,[`some`,`lots of`,`any`,`a lot of`],2,`Câu phủ định "There isn't" + danh từ không đếm được → dùng any.`],
+  [`Would you like ____ orange juice? – Yes, please.`,[`an`,`many`,`a few`,`some`],3,`Trong câu mời lịch sự "Would you like...?" dùng "some" với danh từ không đếm được.`],
+  [`The market has ____ fresh vegetables, so we have many choices.`,[`lots of`,`a little`,`an`,`much`],0,`"vegetables" đếm được số nhiều trong câu khẳng định → dùng lots of.`],
+  [`A ____ of bread is enough for my sandwich.`,[`litre`,`slice`,`bottle`,`teaspoon`],1,`Đơn vị bánh mì làm sandwich → a slice of bread (một lát bánh mì).`],
+  [`We need 200 ____ of flour.`,[`minutes`,`grams`,`metres`,`hours`],1,`Đơn vị khối lượng của bột mì → grams (gam).`],
+  [`What would you like to drink? – ____`,[`Green tea, please.`,`Last weekend.`,`I'm a painter.`,`At the school gate.`],0,`Hỏi muốn uống gì → chọn đồ uống: Green tea, please.`],
+  [`An omelette is usually made with ____.`,[`paper`,`wood`,`paint`,`eggs`],3,`Món trứng tráng (omelette) được làm từ trứng → eggs.`],
+  [`There are ____ people at the food festival; the hall is full.`,[`a lot of`,`an`,`a little`,`much`],0,`"people" là danh từ đếm được số nhiều ở câu khẳng định → dùng a lot of.`],
+  [`Pho is often served with rice noodles and ____.`,[`paintbrushes`,`broth`,`cameras`,`notebooks`],1,`Phở được ăn cùng bánh phở và nước dùng → broth.`],
+  [`How much ____ do we need to make pancakes?`,[`apples`,`flour`,`eggs`,`bananas`],1,`Sau "How much" là danh từ không đếm được → flour (bột mì).`],
+  [`The cook uses bones to make the ____ for the soup.`,[`dessert plate`,`portrait`,`broth`,`camera`],2,`Đầu bếp dùng xương hầm nước dùng → broth.`],
+  [`Our first lesson starts ____ seven o'clock.`,[`in`,`on`,`to`,`at`],3,`Trước giờ cụ thể (seven o'clock) dùng giới từ "at".`],
+  [`We have English ____ Monday mornings.`,[`on`,`at`,`of`,`in`],0,`Trước thứ/buổi của ngày cụ thể (Monday mornings) dùng giới từ "on".`],
+  [`My school was built ____ 2005.`,[`on`,`at`,`from`,`in`],3,`Trước năm (2005) dùng giới từ "in".`],
+  [`The students are reading ____ the library.`,[`in`,`of`,`to`,`on`],0,`Ở bên trong thư viện → in the library.`],
+  [`There is a map ____ the wall.`,[`to`,`in`,`at`,`on`],3,`Treo trên bề mặt tường → on the wall.`],
+  [`The art room is ____ the second floor.`,[`of`,`in`,`at`,`on`],3,`Chỉ tầng nhà dùng giới từ "on" → on the second floor.`],
+  [`My father is ____ work now.`,[`on`,`to`,`at`,`of`],2,`Cụm giới từ cố định: at work (ở nơi làm việc).`],
+  [`We usually have lunch ____ noon.`,[`on`,`at`,`from`,`in`],1,`Cụm chỉ thời điểm cố định: at noon (vào buổi trưa).`],
+  [`The students play basketball in the school ____.`,[`library reading room`,`canteen kitchen`,`computer room`,`gym`],3,`Chơi bóng rổ trong nhà thể chất trường → gym.`],
+  [`Students use computers in the ____.`,[`playground`,`school garden`,`computer room`,`canteen`],2,`Phòng sử dụng máy tính → computer room.`],
+  [`The school has modern ____, including a library and a gym.`,[`portraits`,`recipes`,`ingredients`,`facilities`],3,`Thư viện và phòng thể chất là cơ sở vật chất của trường → facilities.`],
+  [`Can you tell me more about your school? – ____`,[`I'd like some soup.`,`It costs 40,000 dong.`,`It has a new library and twenty classrooms.`,`I prefer pop music.`],2,`Trả lời yêu cầu giới thiệu thêm về ngôi trường → It has a new library and twenty classrooms.`],
+  [`We often do outdoor activities ____ break time.`,[`to`,`in`,`on`,`at`],3,`Cụm giới từ cố định: at break time (vào giờ ra chơi).`],
+  [`The school year begins ____ September.`,[`of`,`in`,`at`,`on`],1,`Trước tháng (September) dùng giới từ "in".`],
+  [`The entrance ____ is next month.`,[`concert hall`,`ingredient`,`examination`,`broth`],2,`Cụm danh từ: entrance examination (kỳ thi đầu vào).`],
+  [`The flowers are growing ____ the school garden.`,[`at noon`,`in`,`on`,`from`],1,`Ở trong khu vườn trường → in the school garden.`],
+  [`Our school has a club for ____ students who are very good at maths.`,[`sweetened`,`boneless`,`chapped`,`gifted`],3,`Học sinh có năng khiếu toán → gifted students.`],
+  [`We will meet ____ the school gate at 8 a.m.`,[`of`,`on`,`at`,`from`],2,`Tại địa điểm cụ thể (cổng trường) → at the school gate.`],
+  [`The exam takes place ____ 15 May.`,[`in`,`of`,`at`,`on`],3,`Trước ngày cụ thể (15 May) dùng giới từ "on".`],
+  [`The children are writing their answers ____ the board.`,[`in`,`from`,`at`,`on`],3,`Viết lên bề mặt bảng → on the board.`],
+  [`The students have a ____ test in the middle of the term.`,[`musical`,`outdoor`,`midterm`,`entrance`],2,`Bài kiểm tra giữa kỳ ("in the middle of the term") → midterm test.`],
+  [`Where do you have PE? – ____`,[`In the gym.`,`Twice a week.`,`At 9 a.m. yesterday.`,`On Tuesday.`],0,`Hỏi địa điểm "Where...?" → trả lời nơi chốn: In the gym.`]
+];
+
+const ANNOUNCE_PASSAGES = [
+  {
+    title:`Passage 01 – Weekend Model Club`,
+    text:`Do you enjoy (1) ________ things with your hands? Join our Weekend Model Club at the youth centre. We meet every Saturday morning from nine to eleven. You can learn to build small houses, boats and bridges from cardboard. Our teacher will show you how to plan a model and choose suitable materials. You do not need to be good at drawing. Beginners are welcome, and older members can help younger ones. Each lesson (2) ________ with a short demonstration. Please bring a pencil, a ruler and an old newspaper to protect your desk. The club provides the other materials. At the end of each month, members display their work and talk about what they learnt. Parents may visit this small exhibition. The club is a great way to develop your (3) ________ and make new friends. Register at the youth centre office before Friday. There are twenty places this month.`,
+    qs:[
+      [`Chỗ trống (1)`,[`making`,`makes`,`made`,`make`],0,`Sau động từ "enjoy" dùng V-ing → making.`],
+      [`Chỗ trống (2)`,[`started`,`start`,`starting`,`starts`],3,`Chủ ngữ số ít "Each lesson" diễn tả lịch trình thường xuyên ở hiện tại đơn → starts.`],
+      [`Chỗ trống (3)`,[`broth`,`entrance`,`sunburn`,`creativity`],3,`Sau tính từ sở hữu "your" cần danh từ hợp ngữ cảnh làm mô hình: creativity (sự sáng tạo).`]
+    ]
+  },
+  {
+    title:`Passage 02 – Healthy Habits Week`,
+    text:`Our school is organising a Healthy Habits Week for all students in Grade 7. The aim is to help everyone learn simple ways to feel well during the school day. On Monday, a teacher will talk about sleep and how to take regular breaks from screens. On Tuesday, students will learn why they should wash their hands before meals. You (1) ________ bring a water bottle to school and refill it when necessary. The school nurse will answer general questions about healthy habits on Wednesday. Remember to use a hat when you spend time outdoors in strong sunshine to help avoid (2) ________. On Thursday, classes will design posters about keeping their surroundings clean. Bring coloured pencils and paper for this activity. On Friday, students will share their posters in the hall. Parents can visit after school. The activities are free, (3) ________ everyone can join them. Ask your class teacher for details.`,
+    qs:[
+      [`Chỗ trống (1)`,[`are`,`did`,`should`,`shouldn't`],2,`Lời khuyên nên mang bình nước đến trường → should.`],
+      [`Chỗ trống (2)`,[`concerts`,`portraits`,`litter`,`sunburn`],3,`Đội mũ dưới nắng gắt để tránh cháy nắng → sunburn.`],
+      [`Chỗ trống (3)`,[`as`,`from`,`than`,`and`],3,`Nối hai mệnh đề bổ sung ý nghĩa cho nhau → and.`]
+    ]
+  },
+  {
+    title:`Passage 03 – Books for a Village School`,
+    text:`Our community club is collecting books for a small school in the countryside. Last year we (1) ________ fifty books, and this year we hope to help even more children. Please bring storybooks, dictionaries or picture books that are still in good condition. We cannot accept books with missing pages. Put your books in the boxes near the school office between Monday and Friday. Write your name and class on a small piece of paper and give it to a volunteer. On Saturday morning, our team will count the books and put them into groups. Students who want to help can meet us at the school library. We also need people to make labels and prepare boxes. We will send the books (2) ________ the village school next week. Everyone can help, even by giving one book. Thank you for supporting this community (3) ________. Your kindness can bring joy to other children.`,
+    qs:[
+      [`Chỗ trống (1)`,[`donate`,`donates`,`donated`,`donating`],2,`Dấu hiệu quá khứ "Last year" → chia thì quá khứ đơn: donated.`],
+      [`Chỗ trống (2)`,[`to`,`on`,`at`,`of`],0,`Cấu trúc: send something to somewhere (gửi cái gì tới nơi nào) → to.`],
+      [`Chỗ trống (3)`,[`recipe`,`portrait`,`project`,`concert ticket`],2,`Hoạt động quyên góp sách là một dự án cộng đồng → community project.`]
+    ]
+  },
+  {
+    title:`Passage 04 – Green Street Morning`,
+    text:`Would you like to make your neighbourhood cleaner? Our Green Street group invites students and their families to join a community morning this Sunday. We cleaned a small park last month and (1) ________ several bags of recyclable paper and bottles. This time we will work near the community centre. Please arrive at eight o'clock and listen to the group leader before starting. Adults will be there to help. We will provide gloves and bags for ordinary litter. Leave any sharp or unknown objects alone and tell an adult. Some volunteers will also water the flowers near the entrance. After the activity, we will share ideas about keeping the street clean. Students can bring a reusable water bottle and wear comfortable shoes. Please sign up with your class teacher before Thursday. We hope to (2) ________ as much suitable material as possible. Join us and help your local (3) ________ become a nicer place for everyone.`,
+    qs:[
+      [`Chỗ trống (1)`,[`collect`,`collecting`,`collects`,`collected`],3,`Song song với "cleaned ... last month" trong quá khứ đơn → collected.`],
+      [`Chỗ trống (2)`,[`compose`,`perform`,`serve`,`recycle`],3,`Tái chế càng nhiều vật liệu phù hợp càng tốt → recycle.`],
+      [`Chỗ trống (3)`,[`community`,`instrument`,`recipe`,`museum`],0,`Giúp cộng đồng địa phương trở nên tốt đẹp hơn → local community.`]
+    ]
+  },
+  {
+    title:`Passage 05 – Young Artists Exhibition`,
+    text:`The school art club invites you to our Young Artists Exhibition on Saturday. Students from six classes will display drawings, paintings and photographs in the school hall. Some works show familiar places in our town, while others show animals and imaginary worlds. The exhibition is different (1) ________ our usual art lessons because visitors can talk directly to the young artists. A short talk about painting will begin at ten o'clock. You can also watch two students paint a (2) ________ of a volunteer from the audience. Please do not touch the pictures on display. You may take photos in the hall, but ask an artist before photographing their work closely. Admission is free for all students and parents. There will be a table where visitors can leave short, friendly comments for the artists. We hope you enjoy the exhibition. If you prefer photography (3) ________ painting, there is a special display near the entrance.`,
+    qs:[
+      [`Chỗ trống (1)`,[`than`,`with`,`from`,`as`],2,`Cấu trúc cố định: different from (khác với).`],
+      [`Chỗ trống (2)`,[`recipe`,`timetable`,`broth`,`portrait`],3,`Vẽ chân dung một tình nguyện viên → paint a portrait.`],
+      [`Chỗ trống (3)`,[`at`,`to`,`than`,`from`],1,`Cấu trúc cố định: prefer A to B (thích A hơn B).`]
+    ]
+  },
+  {
+    title:`Passage 06 – Folk Music Evening`,
+    text:`Come to our Folk Music Evening at the community hall next Friday. The programme begins at seven and lasts about ninety minutes. Local musicians will (1) ________ songs from different parts of Viet Nam. A student group will also play traditional musical instruments. Some songs are lively, while others are quiet and gentle. The event is not as formal (2) ________ a large concert, so families with children are welcome. Before the show, visitors can read short notes about the instruments and learn how musicians prepare for a performance. During the break, please stay inside the hall and keep the walkways clear. Tickets cost twenty thousand dong for adults, and school students can enter free with a student card. You can get tickets at the community centre office from Monday. Please arrive fifteen minutes early to find your seat. Would you like to listen (3) ________ folk music with your friends? This is an excellent chance.`,
+    qs:[
+      [`Chỗ trống (1)`,[`recycle`,`donate`,`boil`,`perform`],3,`Các nhạc sĩ địa phương sẽ biểu diễn các bài hát → perform.`],
+      [`Chỗ trống (2)`,[`from`,`like`,`than`,`as`],3,`Cấu trúc so sánh không bằng: not as + adj + as → as.`],
+      [`Chỗ trống (3)`,[`in`,`to`,`on`,`at`],1,`Động từ cố định: listen to (nghe).`]
+    ]
+  },
+  {
+    title:`Passage 07 – Photography Workshop`,
+    text:`Do you like taking photos? Our art teacher is offering a photography workshop for students next Wednesday afternoon. You do not need an expensive camera: a simple camera is enough. The teacher will show you how light changes a picture and why two photos of the same place can look different (1) ________ each other. Students will work in pairs and take photos of plants, books and objects around the school. Please ask permission before taking pictures of people. At the end of the workshop, each pair will choose one picture to share. We will discuss the colours and shapes in the pictures. If you prefer (2) ________ photos indoors, there will be a table with interesting objects near the window. Bring a notebook for your ideas. The workshop starts at two and finishes at four. To join, contact the art club on Monday. There are only fifteen places, and the workshop is (3) ________.`,
+    qs:[
+      [`Chỗ trống (1)`,[`as`,`at`,`from`,`than`],2,`Cấu trúc: different from each other (khác nhau).`],
+      [`Chỗ trống (2)`,[`taking`,`took`,`takes`,`take`],0,`Sau động từ "prefer" dùng V-ing → taking.`],
+      [`Chỗ trống (3)`,[`free`,`boneless`,`chapped`,`salty`],0,`Tính từ phù hợp mô tả buổi workshop không mất phí → free (miễn phí).`]
+    ]
+  },
+  {
+    title:`Passage 08 – Pancake Morning`,
+    text:`Welcome to our school cooking club's Pancake Morning. We will meet in the school kitchen on Saturday at nine o'clock. The teacher will introduce the main (1) ________ before we start. Each group will need eggs, milk, flour and a little sugar. We have enough bowls and spoons for everyone, so you do not need to bring (2) ________ equipment from home. Students will measure the ingredients and mix them in small groups. The teacher will take care of the hot cooking area. After the pancakes are ready, we will add fruit and share them with our classmates. Remember to tell the teacher about any food allergies before the lesson. We will also learn how to clean the kitchen and avoid wasting food. How (3) ________ students can join? There are sixteen places, so please register early at the school office. The lesson is free, and parents can collect students at eleven.`,
+    qs:[
+      [`Chỗ trống (1)`,[`facilities`,`instruments`,`portraits`,`ingredients`],3,`Trứng, sữa, bột, đường là các nguyên liệu chính → ingredients.`],
+      [`Chỗ trống (2)`,[`many`,`a`,`an`,`any`],3,`Câu phủ định "do not need" + danh từ không đếm được "equipment" → any.`],
+      [`Chỗ trống (3)`,[`many`,`often`,`long`,`much`],0,`"students" là danh từ đếm được số nhiều → hỏi số lượng dùng How many.`]
+    ]
+  },
+  {
+    title:`Passage 09 – Lunch at Lotus Café`,
+    text:`Lotus Café welcomes students and families to its new lunch menu. We serve rice, vegetable soup, omelettes and fresh fruit. There are also bowls of chicken noodle soup for customers who prefer a warm meal. Each lunch set includes a main dish and a glass of water. Would you like (1) ________ orange juice with your meal? You can order a glass at the counter. Our cooks prepare the food in the morning using fresh ingredients. There are (2) ________ different dishes on the menu, including meals without meat. Please tell the staff about food allergies before ordering. A bowl of noodle soup costs thirty-five thousand dong. How (3) ________ is a glass of orange juice? It is fifteen thousand dong. The café opens at eleven and closes at two in the afternoon. Families can call ahead to book a table. We look forward to seeing you this weekend.`,
+    qs:[
+      [`Chỗ trống (1)`,[`many`,`some`,`a few`,`an`],1,`Trong câu mời lịch sự "Would you like...?" với danh từ không đếm được dùng some.`],
+      [`Chỗ trống (2)`,[`lots of`,`an`,`much`,`a little`],0,`Đi với danh từ đếm được số nhiều "different dishes" → lots of.`],
+      [`Chỗ trống (3)`,[`long`,`many`,`often`,`much`],3,`Hỏi giá tiền ("It is fifteen thousand dong") → dùng How much.`]
+    ]
+  },
+  {
+    title:`Passage 10 – Traditional Food Fair`,
+    text:`Join the Traditional Food Fair in our school courtyard next Sunday. Each class will introduce one Vietnamese dish and explain the ingredients used to make it. Visitors can learn about noodle soup, spring rolls, rice dishes and local snacks. The cooking club will show how to prepare a simple fruit drink using a (1) ________ of water and fresh fruit. There will be information cards beside every dish, so please read them before choosing food. If you have a food allergy, talk to a teacher before tasting anything. We will have (2) ________ tables for visitors and a separate area for washing hands. The fair opens at eight thirty and finishes before noon. Students should bring reusable cups if possible. How (3) ________ tickets can each family buy? Each family can buy four tasting tickets at the school office. The money will support new books for our library. Everyone is welcome.`,
+    qs:[
+      [`Chỗ trống (1)`,[`kilo`,`litre`,`slice`,`pair`],1,`Đơn vị đo chất lỏng (water) → a litre of water (1 lít nước).`],
+      [`Chỗ trống (2)`,[`an`,`a little`,`a lot of`,`much`],2,`Đi với danh từ đếm được số nhiều "tables" ở câu khẳng định → a lot of.`],
+      [`Chỗ trống (3)`,[`old`,`far`,`many`,`much`],2,`"tickets" là danh từ đếm được số nhiều → How many.`]
+    ]
+  },
+  {
+    title:`Passage 11 – School Open Day`,
+    text:`Our lower secondary school welcomes future students and their families to Open Day. The event will take place (1) ________ Saturday, 14 March. Please meet our student guides at the main gate at eight thirty. They will take small groups around the school and introduce the school facilities. You can see the library, the computer room and the science laboratory. The music room is (2) ________ the second floor, next to the art room. At ten o'clock, visitors can watch a short performance in the hall. Teachers will be available to answer questions about school subjects and outdoor activities. Please do not enter classrooms without a guide because some students may be studying. There is a quiet place for parents to wait near the office. If you need more details, ask the information team at the entrance. The visit finishes (3) ________ noon. We hope you have a pleasant morning at our school.`,
+    qs:[
+      [`Chỗ trống (1)`,[`of`,`at`,`on`,`in`],2,`Trước thứ và ngày cụ thể (Saturday, 14 March) dùng giới từ "on".`],
+      [`Chỗ trống (2)`,[`from`,`at`,`on`,`in`],2,`Chỉ tầng nhà ("the second floor") dùng giới từ "on".`],
+      [`Chỗ trống (3)`,[`at`,`in`,`of`,`on`],0,`Cụm cố định chỉ buổi trưa: at noon.`]
+    ]
+  },
+  {
+    title:`Passage 12 – Library Reading Afternoon`,
+    text:`Our school library is holding a Reading Afternoon for Grade 7 students next Thursday. The event begins (1) ________ two o'clock and lasts one hour. Students will choose a short story and discuss it with a partner. There are English books, Vietnamese books and picture books on the shelves. Please leave your school bags in the area near the library entrance. You may take a notebook and a pencil to your reading table. The librarian will introduce the different parts of the library and show you how to borrow books. There will also be a small display of student book reviews (2) ________ the wall beside the door. If you would like to share your own review, write a few sentences about your favourite book. Please keep your voice low so everyone can concentrate. Meet your class teacher (3) ________ the classroom before walking to the library together. We hope you enjoy reading.`,
+    qs:[
+      [`Chỗ trống (1)`,[`at`,`on`,`of`,`in`],0,`Trước giờ cụ thể (two o'clock) dùng "at".`],
+      [`Chỗ trống (2)`,[`on`,`in`,`from`,`at`],0,`Trưng bày trên bề mặt tường → on the wall.`],
+      [`Chỗ trống (3)`,[`from`,`on`,`of`,`in`],3,`Gặp giáo viên ở bên trong lớp học → in the classroom.`]
+    ]
+  }
+];
+
+const CLOZE_PASSAGES = [
+  {
+    title:`Passage 01 – A garden on the balcony`,
+    text:`Nhi lives with her parents in a small flat. Their home does not have a large garden, but Nhi enjoys (1) ________ plants on the balcony. She started this hobby after her aunt gave her a little pot of mint. Now there are several pots beside the window. Every morning, she (2) ________ the soil and looks at the leaves. She waters the plants when they need water and moves them away from very strong sunlight. At weekends she reads short articles about plants and writes useful ideas in a notebook. Sometimes a plant does not grow well, so she asks her aunt for advice. Her favourite part is seeing a new leaf appear. Gardening teaches her to be (3) ________ because plants need time to grow. Her brother likes (4) ________ photos of the balcony when the flowers open. They often share these photos with their grandparents. Nhi thinks that a hobby does not need to cost much money. It can begin with a small idea and a little care. She hopes to (5) ________ a simple plant label for every pot next month.`,
+    qs:[
+      [`Chỗ trống (1)`,[`growing`,`grew`,`grow`,`grows`],0,`Sau động từ "enjoys" dùng V-ing → growing.`],
+      [`Chỗ trống (2)`,[`checking`,`checks`,`check`,`checked`],1,`Thói quen hằng sáng ("Every morning") với chủ ngữ số ít "she" → checks.`],
+      [`Chỗ trống (3)`,[`patience`,`patients`,`patient`,`impatiently`],2,`Sau "to be" cần tính từ: patient (kiên nhẫn).`],
+      [`Chỗ trống (4)`,[`taking`,`took`,`takes`,`take`],0,`Sau "likes" dùng V-ing để chỉ sở thích → taking.`],
+      [`Chỗ trống (5)`,[`play`,`do`,`make`,`collect`],2,`Tạo/làm nhãn tên cây → make a simple plant label.`]
+    ]
+  },
+  {
+    title:`Passage 02 – A better school morning`,
+    text:`Every morning, Tuan gets ready for school with his younger sister. He used to forget his books and rush out of the house, so his family decided to make a simple morning plan. Now he prepares his school bag in the evening and goes to bed at a regular time. He knows that enough sleep helps him feel (1) ________ during lessons. He eats breakfast with his family and drinks water before leaving. His sister sometimes reads while waiting for him, but their mother reminds her not to read in (2) ________ light. At school, Tuan washes his hands before lunch and uses his own water bottle. He and his friends enjoy walking around the playground during breaks. They do not need to run all the time; they can also talk and rest. His teacher says students (3) ________ take breaks when their eyes feel tired. Tuan keeps his desk clean (4) ________ tidy. He feels more ready to learn now and enjoys sharing his ideas with classmates. He thinks healthy (5) ________ are easier to follow when the whole family helps.`,
+    qs:[
+      [`Chỗ trống (1)`,[`boneless`,`active`,`musical`,`salty`],1,`Ngủ đủ giấc giúp cảm thấy năng động, tỉnh táo → active.`],
+      [`Chỗ trống (2)`,[`delicious`,`musical`,`dim`,`fresh`],2,`Ánh sáng yếu/mờ → dim light.`],
+      [`Chỗ trống (3)`,[`shouldn't`,`should`,`did`,`are`],1,`Lời khuyên nên nghỉ giải lao khi mỏi mắt → should.`],
+      [`Chỗ trống (4)`,[`than`,`as`,`and`,`from`],2,`Nối hai tính từ "clean" và "tidy" → and.`],
+      [`Chỗ trống (5)`,[`exams`,`ingredients`,`habits`,`portraits`],2,`Thói quen lành mạnh → healthy habits.`]
+    ]
+  },
+  {
+    title:`Passage 03 – A useful Saturday`,
+    text:`Last Saturday, Class 7B visited a community centre near their school. The centre has a small library for local children, but many books were not in the right places. The class (1) ________ to help. Their teacher divided them into groups. One group cleaned the shelves, and another group sorted the books by topic. Hoa and Minh (2) ________ colourful labels for the shelves. They put animal stories in one section and science books in another. Some volunteers read stories to younger children who came to the centre. The children enjoyed listening and asked many questions. At eleven o'clock, the class finished its work and looked around the room. The librarian thanked everyone for their help. She said the new labels would make books easier to find. Before leaving, the students (3) ________ a box of storybooks to the centre. Hoa felt proud because she helped her (4) ________. She and her friends did not (5) ________ anything expensive; they simply gave their time. On Monday they told the other classes about the activity and invited more students to help next month.`,
+    qs:[
+      [`Chỗ trống (1)`,[`deciding`,`decide`,`decides`,`decided`],3,`Câu chuyện xảy ra "Last Saturday" → chia quá khứ đơn: decided.`],
+      [`Chỗ trống (2)`,[`made`,`makes`,`make`,`making`],0,`Động từ quá khứ của "make" là made.`],
+      [`Chỗ trống (3)`,[`donates`,`donate`,`donated`,`donating`],2,`Kể sự việc đã qua ở quá khứ đơn → donated.`],
+      [`Chỗ trống (4)`,[`community`,`instrument`,`ingredient`,`exam`],0,`Giúp đỡ cộng đồng của mình → community.`],
+      [`Chỗ trống (5)`,[`buys`,`bought`,`buying`,`buy`],3,`Sau trợ động từ "did not" dùng động từ nguyên mẫu: buy.`]
+    ]
+  },
+  {
+    title:`Passage 04 – A collection of postcards`,
+    text:`Bao has an unusual hobby: collecting postcards. He (1) ________ them in a large blue album that his grandfather gave him. His first postcard came from a cousin who visited Da Lat. It showed flowers beside a lake. After that, Bao began asking relatives to send him a postcard when they travelled. He does not need to visit every place himself. He likes (2) ________ about new places through the pictures and messages. On Sunday afternoons, he reads the cards and puts them in groups. Some show mountains, while others show towns or beaches. His favourite card has a drawing of a small fishing village. He sometimes looks up the place on a map and writes its name in his notebook. Collecting postcards helps him develop his (3) ________. His friends have different hobbies, but they often ask to see his album. Bao (4) ________ his collection with them during club meetings. He also enjoys writing postcards to friends who live far away. He often shows a new card to his cousin. He thinks that collecting things can be a good way to learn and (5) ________ friends.`,
+    qs:[
+      [`Chỗ trống (1)`,[`keep`,`kept`,`keeping`,`keeps`],3,`Thói quen ở hiện tại với chủ ngữ "He" → keeps.`],
+      [`Chỗ trống (2)`,[`learnt`,`learning`,`learns`,`learn`],1,`Sau "likes" dùng V-ing → learning.`],
+      [`Chỗ trống (3)`,[`broth`,`knowledge`,`entrance`,`sunburn`],1,`Tra bản đồ và tìm hiểu địa danh giúp phát triển kiến thức → knowledge.`],
+      [`Chỗ trống (4)`,[`sharing`,`share`,`to share`,`shares`],3,`Thói quen hiện tại đơn với chủ ngữ "Bao" → shares.`],
+      [`Chỗ trống (5)`,[`do`,`make`,`play`,`take`],1,`Cụm cố định: make friends (kết bạn).`]
+    ]
+  },
+  {
+    title:`Passage 05 – The first school concert`,
+    text:`Our class is preparing a concert for Teachers' Day. At first, some students wanted to sing modern songs, while others preferred folk music (1) ________ pop music. We talked about the programme and decided to include both kinds of music. Linh will play the violin, and Nam will play the guitar. Two other students are practising a dance. The hall is not as large (2) ________ the town theatre, but it has enough seats for our teachers and classmates. We practise after school twice a week. Our music teacher helps us listen carefully to one another. She says the performance is not a competition; everyone has an important part. Some students who do not like singing will design posters or arrange the chairs. Others will (3) ________ photos of the event with permission. The posters look very different (4) ________ the ones we made last year because we are using bright colours. We hope the concert will make everyone happy. On the day of the show, we will arrive early and check our instruments. We are excited to (5) ________ in front of our school.`,
+    qs:[
+      [`Chỗ trống (1)`,[`than`,`from`,`as`,`to`],3,`Cấu trúc: prefer A to B → to.`],
+      [`Chỗ trống (2)`,[`from`,`like`,`than`,`as`],3,`So sánh không bằng: not as + adj + as → as.`],
+      [`Chỗ trống (3)`,[`compose`,`do`,`make`,`take`],3,`Cụm cố định: take photos (chụp ảnh).`],
+      [`Chỗ trống (4)`,[`as`,`than`,`with`,`from`],3,`Cấu trúc: different from (khác với).`],
+      [`Chỗ trống (5)`,[`recycle`,`serve`,`stew`,`perform`],3,`Hào hứng biểu diễn trước toàn trường → perform.`]
+    ]
+  },
+  {
+    title:`Passage 06 – A visit to an art gallery`,
+    text:`Last month, Mai went to an art gallery with her cousin. At the entrance, they received a small map of the rooms. The first room displayed portraits of people in different jobs. Mai liked a painting of a young musician because the colours were warm and bright. Her cousin preferred landscapes (1) ________ portraits. They moved to the second room, where several artists had painted rivers and fields. One picture looked (2) ________ the view near Mai's grandparents' house. Another picture showed a busy city at night. It was not as colourful (3) ________ the first painting, but it was still interesting. A guide explained how artists use light and shadow. The girls listened carefully and asked questions. They did not touch the paintings, and they only took photos where the signs allowed it. Before leaving, Mai bought a small card with a picture of the gallery. She wants to (4) ________ a landscape at home and show it to her art teacher. Her cousin hopes to visit another (5) ________ during the next holiday. Both girls learnt that people can enjoy different kinds of art.`,
+    qs:[
+      [`Chỗ trống (1)`,[`as`,`than`,`to`,`from`],2,`Cấu trúc: prefer A to B → to.`],
+      [`Chỗ trống (2)`,[`than`,`from`,`as`,`like`],3,`Trông giống như → looked like.`],
+      [`Chỗ trống (3)`,[`from`,`with`,`than`,`as`],3,`So sánh không bằng: not as + adj + as → as.`],
+      [`Chỗ trống (4)`,[`compose`,`boil`,`paint`,`play`],2,`Vẽ tranh phong cảnh → paint a landscape.`],
+      [`Chỗ trống (5)`,[`recipe`,`exhibition`,`examination`,`canteen`],1,`Đi tham quan một buổi triển lãm khác → exhibition.`]
+    ]
+  },
+  {
+    title:`Passage 07 – Puppets on a small stage`,
+    text:`The school drama club is working on a puppet show for younger students. Their teacher tells them that a puppet can tell a story without looking exactly (1) ________ a real person. The club members make colourful characters from paper and old cloth. One student writes a simple story about two friends who help each other. Another student chooses music to play during the show. The group practises moving the puppets slowly so the audience can follow the action. At first, the story is too long. The students shorten it because their show should not be as long (2) ________ a normal film. They also paint a background for the stage. It is different (3) ________ the one they used at the last school festival. On Friday, the club will invite a small class to watch the performance. After the show, the children can ask questions about the puppets. The club hopes to (4) ________ again next month. The members enjoy working together and learning about different forms of (5) ________. They are proud of what they have made from simple materials.`,
+    qs:[
+      [`Chỗ trống (1)`,[`from`,`than`,`like`,`as`],2,`Trông giống hệt người thật → looking exactly like.`],
+      [`Chỗ trống (2)`,[`like`,`than`,`as`,`from`],2,`So sánh không bằng: not as long as → as.`],
+      [`Chỗ trống (3)`,[`than`,`from`,`as`,`with`],1,`Cấu trúc cố định: different from.`],
+      [`Chỗ trống (4)`,[`perform`,`donate`,`boil`,`order`],0,`Hy vọng được biểu diễn lại vào tháng sau → perform.`],
+      [`Chỗ trống (5)`,[`school exams`,`art`,`health`,`food`],1,`Tìm hiểu các loại hình nghệ thuật khác nhau → forms of art.`]
+    ]
+  },
+  {
+    title:`Passage 08 – Making vegetable soup`,
+    text:`On Sunday morning, An helps his father prepare vegetable soup for lunch. They check the kitchen first. There are (1) ________ carrots and potatoes in a basket, but there is no onion. His father writes a short shopping list, and they go to the market together. At the vegetable stall, An asks how (2) ________ a kilo of potatoes costs. They buy a few fresh vegetables and return home. His father washes the vegetables and prepares them for cooking. An measures the water and puts the bowls on the table. They add a small amount of salt and pepper to the soup. There is (3) ________ water in the pot because they are cooking for the whole family. While the soup cooks, An writes the names of the (4) ________ in his English notebook. He wants to remember the new words. At noon, the family sits down for lunch. His sister asks for another (5) ________ of soup because she likes its taste. An feels pleased that he helped with a family meal. He plans to learn another simple recipe next weekend.`,
+    qs:[
+      [`Chỗ trống (1)`,[`a`,`an`,`much`,`some`],3,`Câu khẳng định với danh từ đếm được số nhiều "carrots and potatoes" → some.`],
+      [`Chỗ trống (2)`,[`often`,`much`,`long`,`many`],1,`Cấu trúc hỏi giá: how much ... costs.`],
+      [`Chỗ trống (3)`,[`a few`,`an`,`a lot of`,`many`],2,`"water" là danh từ không đếm được ở câu khẳng định → dùng a lot of.`],
+      [`Chỗ trống (4)`,[`portraits`,`facilities`,`instruments`,`ingredients`],3,`Tên các nguyên liệu nấu ăn → ingredients.`],
+      [`Chỗ trống (5)`,[`bowl`,`pair`,`slice`,`sheet`],0,`Xin thêm một bát súp nữa → another bowl of soup.`]
+    ]
+  },
+  {
+    title:`Passage 09 – A breakfast stall`,
+    text:`There is a small breakfast stall near Vy's school. It opens early, so people can buy food before going to work or school. The owner sells bread, eggs, noodle soup and several kinds of drinks. There are (1) ________ choices on the menu. Vy usually visits the stall with her father on Saturday. She likes a bowl of noodle soup and a glass of water. Her father sometimes orders an omelette with two slices of bread. The owner asks whether they would like (2) ________ tea after breakfast. Vy notices that the soup has a special taste. The owner says the (3) ________ is made with vegetables and other ingredients. One morning, Vy asks how (4) ________ a bowl of soup costs. The owner points to the price on the menu. Vy pays for the food with her father and thanks the owner. Before leaving, they put their empty bowls on the return table. Vy thinks the small stall is friendly and comfortable. It is a good place to enjoy a meal with her family. They do not buy (5) ________ cakes that morning because they have enough food at home.`,
+    qs:[
+      [`Chỗ trống (1)`,[`much`,`lots of`,`a little`,`an`],1,`"choices" đếm được số nhiều ở câu khẳng định → lots of.`],
+      [`Chỗ trống (2)`,[`an`,`many`,`some`,`a few`],2,`Câu mời dùng "would like some tea" với danh từ không đếm được "tea".`],
+      [`Chỗ trống (3)`,[`portrait`,`broth`,`facility`,`instrument`],1,`Nước dùng súp được nấu từ rau củ → broth.`],
+      [`Chỗ trống (4)`,[`many`,`long`,`often`,`much`],3,`Hỏi giá tiền: how much ... costs.`],
+      [`Chỗ trống (5)`,[`a`,`an`,`much`,`any`],3,`Câu phủ định "do not buy" + danh từ số nhiều "cakes" → any.`]
+    ]
+  },
+  {
+    title:`Passage 10 – A cooking lesson with Grandma`,
+    text:`Lan visits her grandmother every Sunday afternoon. This week, her grandmother teaches her to make a simple omelette. First they read the recipe and check the kitchen. They need three eggs, a little water and a (1) ________ of salt. There are (2) ________ eggs in the fridge, so Lan takes three of them. She asks how (3) ________ eggs her grandmother uses when she cooks for the whole family. Grandma explains that the number depends on how many people will eat. Lan helps mix the eggs in a bowl. Her grandmother does the cooking and tells Lan why she should be careful near a hot pan. While they wait, Lan sets the table and brings a plate of fresh vegetables. Her brother arrives and asks whether there is (4) ________ bread in the kitchen. Grandma gives him two slices. They sit down together when the omelette is ready. Lan writes the (5) ________ in a notebook because she wants to remember it. She likes spending time with her grandmother and learning about food. Next Sunday, they hope to try a different dish from their family cookbook.`,
+    qs:[
+      [`Chỗ trống (1)`,[`teaspoon`,`bottle`,`slice`,`kilo`],0,`Một thìa cà phê muối → a teaspoon of salt.`],
+      [`Chỗ trống (2)`,[`much`,`an`,`a`,`some`],3,`Câu khẳng định với danh từ số nhiều "eggs" → some.`],
+      [`Chỗ trống (3)`,[`many`,`much`,`far`,`long`],0,`"eggs" đếm được số nhiều → how many.`],
+      [`Chỗ trống (4)`,[`many`,`a few`,`any`,`an`],2,`Câu hỏi gián tiếp ("asks whether there is...") với danh từ không đếm được "bread" → any.`],
+      [`Chỗ trống (5)`,[`recipe`,`portrait`,`instrument`,`exhibition`],0,`Ghi lại công thức món ăn vào sổ → recipe.`]
+    ]
+  },
+  {
+    title:`Passage 11 – A new school library`,
+    text:`My school has a new library. It is (1) ________ the first floor of the main building, next to the teachers' room. There are large windows, so the room is bright in the morning. The library opens (2) ________ seven thirty on school days. Students can read books before class or during their lunch break. There are shelves for science books, stories and English magazines. Our librarian puts small signs on each shelf to help us find the books. A group of students meets in the library every Wednesday. They read a short story and discuss their favourite characters. Sometimes they write reviews and put them (3) ________ the wall. The librarian encourages us to return books on time and keep them clean. My friend loves reading about animals, while I enjoy books about art. We often visit the library together (4) ________ Friday afternoons. The new library is one of my favourite school (5) ________. It gives us a quiet place to read, study and share ideas. I hope our school will add more English books to the shelves next year.`,
+    qs:[
+      [`Chỗ trống (1)`,[`from`,`on`,`at`,`in`],1,`Chỉ tầng lầu dùng giới từ "on" → on the first floor.`],
+      [`Chỗ trống (2)`,[`at`,`on`,`of`,`in`],0,`Trước giờ cụ thể (seven thirty) dùng "at".`],
+      [`Chỗ trống (3)`,[`in`,`on`,`from`,`at`],1,`Dán trên tường → on the wall.`],
+      [`Chỗ trống (4)`,[`at`,`of`,`in`,`on`],3,`Trước thứ + buổi cụ thể (Friday afternoons) dùng "on".`],
+      [`Chỗ trống (5)`,[`instruments`,`recipes`,`ingredients`,`facilities`],3,`Thư viện là một trong các cơ sở vật chất của trường → school facilities.`]
+    ]
+  },
+  {
+    title:`Passage 12 – A visit from another school`,
+    text:`Next Tuesday, twenty students from a nearby school will visit our lower secondary school. They will arrive (1) ________ eight o'clock and meet the student guides near the main gate. First, the guides will take them to the science lab, where our teacher will show them some learning materials. Then they will visit the computer room and the library. The library is (2) ________ the second floor. At ten o'clock, the visitors will watch a short music performance in the hall. Our music club has practised for two weeks. After the performance, everyone will have a break in the courtyard. Some students will play games, while others will talk about their favourite subjects. We want to tell our visitors about the outdoor (3) ________ at our school. They will also see the flowers (4) ________ our school garden. Before leaving, they will write a short message about their visit on a card. The cards will go into a display in the library. We hope the visitors enjoy their morning and learn something new. We look forward to meeting them again (5) ________ the next school term.`,
+    qs:[
+      [`Chỗ trống (1)`,[`at`,`on`,`in`,`of`],0,`Trước giờ cụ thể (eight o'clock) dùng "at".`],
+      [`Chỗ trống (2)`,[`on`,`from`,`at`,`in`],0,`Chỉ tầng nhà → on the second floor.`],
+      [`Chỗ trống (3)`,[`ingredients`,`activities`,`recipes`,`portraits`],1,`Các hoạt động ngoài trời → outdoor activities.`],
+      [`Chỗ trống (4)`,[`from`,`on`,`to`,`in`],3,`Ở trong vườn trường → in our school garden.`],
+      [`Chỗ trống (5)`,[`of`,`in`,`on`,`at`],1,`Trong học kỳ tiếp theo → in the next school term.`]
+    ]
+  }
+];
+
+const RC_PASSAGES = [
+  {
+    title:`Passage 01 – A hobby shared by three generations`,
+    text:`When Minh was ten, his grandfather showed him an old box of stamps. Some stamps had pictures of birds, while others showed buildings or famous places. Minh was interested in the different colours and asked many questions. His grandfather gave him a few stamps to start his own collection.\n\nMinh now spends about thirty minutes on his hobby every Sunday afternoon. He puts the stamps in an album and writes the name of each country under them. He sometimes reads about the animals or buildings on the stamps. His mother helps him find information when a name is difficult to read. Minh does not buy expensive stamps. His relatives give him used ones, and he exchanges stamps with two friends at school.\n\nLast month, Minh took his album to a class activity about hobbies. He showed a stamp with a picture of a bridge and explained where the bridge was. Some classmates were surprised that a small piece of paper could tell them so much. After the lesson, one friend brought him a stamp from an old letter.\n\nMinh's favourite thing about collecting stamps is the time he spends with his grandfather. They sit together, talk about the pictures and share stories. His grandfather sometimes tells him about places he visited when he was younger. Minh thinks a hobby can help people learn new things and become closer to their family. He plans to make a special page in his album for stamps that remind him of family trips.`,
+    qs:[
+      [`What is the best title for the passage?`,[`A difficult school examination`,`A trip across the world`,`A shop selling old letters`,`A family hobby with many benefits`],3,`Bài đọc nói về sở thích sưu tầm tem giúp Minh học kiến thức và gắn kết với ông cùng gia đình.`],
+      [`Who gave Minh his first stamps?`,[`His mother`,`His teacher`,`His grandfather`,`His classmate`],2,`Đoạn 1: "His grandfather gave him a few stamps to start his own collection."`],
+      [`How often does Minh work on his collection?`,[`Every morning`,`Every school day`,`Every Sunday afternoon`,`Once a year`],2,`Đoạn 2: "Minh now spends about thirty minutes on his hobby every Sunday afternoon."`],
+      [`The word “them” in paragraph 2 refers to _____.`,[`the friends`,`the stamps`,`the countries`,`the relatives`],1,`"He puts the stamps in an album and writes the name of each country under them" → them chỉ "the stamps".`],
+      [`What can we learn from Minh's story?`,[`Minh does not share his hobby with others.`,`A simple hobby can bring family members together.`,`Collecting stamps requires travelling abroad.`,`All stamps are expensive.`],1,`Đoạn cuối: sở thích giúp học điều mới và gắn kết các thành viên gia đình.`]
+    ]
+  },
+  {
+    title:`Passage 02 – A classroom that feels comfortable`,
+    text:`Class 7C wanted to make its classroom a more comfortable place to learn. Some students found it difficult to read from the board. Their teacher asked the class to discuss small changes that could help everyone.\n\nFirst, they made a plan to keep the classroom tidy. Each group checks the desks and puts books in the correct places at the end of the day. The students also open the curtains in the morning to let natural light into the room. When the weather is suitable, their teacher opens the windows for fresh air.\n\nSecond, the class decided to spend part of each break away from screens. Some students walk around the playground with friends. Others sit in a quiet place and talk or read a book. The teacher reminded everyone that breaks are a time to rest, not a competition to see who can do the most exercise.\n\nFinally, the students made a poster about helpful daily habits. It reminds them to bring water, wash their hands before meals and get enough sleep. They put the poster near the classroom door so everyone can see it. They also agreed to remind each other in a friendly way rather than laugh at anyone who forgets.\n\nAfter several weeks, the class discussed the changes again. Many students said the room was easier to work in. They understood that healthy habits are not just about sports or food. A clean, comfortable classroom and kindness towards classmates can also help them enjoy learning.`,
+    qs:[
+      [`What is the passage mainly about?`,[`A school sports competition`,`A new restaurant at school`,`Small changes for a better classroom`,`A lesson about painting`],2,`Cả bài nói về những thay đổi nhỏ của lớp 7C giúp lớp học thoải mái, sạch đẹp và lành mạnh hơn.`],
+      [`Why did students open the curtains?`,[`To let natural light into the room`,`To close the windows`,`To hide the desks`,`To read the poster outside`],0,`Đoạn 2: "open the curtains in the morning to let natural light into the room."`],
+      [`What did the teacher say about breaks?`,[`Students should compete.`,`Everyone must run.`,`They are a time to rest.`,`Students must use screens.`],2,`Đoạn 3: "breaks are a time to rest, not a competition...".`],
+      [`Where did the students put the poster?`,[`In the science lab`,`On the playground`,`Near the classroom door`,`In the school kitchen`],2,`Đoạn 4: "They put the poster near the classroom door so everyone can see it."`],
+      [`Which is NOT mentioned as a change?`,[`Buying new computers`,`Bringing water`,`Keeping desks tidy`,`Taking breaks from screens`],0,`Bài không hề nhắc đến việc mua máy tính mới (Buying new computers).`]
+    ]
+  },
+  {
+    title:`Passage 03 – The reading corner project`,
+    text:`Last summer, a group of teenagers in a small town decided to help children who had few books at home. They asked the community centre if they could make a reading corner in an empty room. The manager liked their idea and gave them permission to use the room on Saturday mornings.\n\nThe teenagers started by collecting books from friends and neighbours. They checked every book carefully and put books with missing pages aside. The books had to be clean and useful for children. Then they cleaned the room, arranged several tables and painted colourful labels for the shelves. Some parents gave them cushions. The group did not have much money, but they found useful things.\n\nOn the first Saturday, twelve children came to the reading corner. Two volunteers read stories aloud, while the others helped children choose books. A little boy was shy at first, so a volunteer sat beside him and helped him find a story about animals. By the end of the morning, he was talking happily about his favourite character.\n\nThe group continued the activity for six weeks. More children joined, and some older children began reading stories to younger ones. At the end of summer, the volunteers made a list of the books that children liked most and gave it to the manager.\n\nThe teenagers learnt that community service did not always mean giving money. They could share their time, their skills and their ideas. They hope the reading corner will remain open during the school year.`,
+    qs:[
+      [`What did the teenagers create?`,[`A music club`,`A food shop`,`A new sports centre`,`A reading corner`],3,`Đoạn 1: "make a reading corner in an empty room."`],
+      [`Who allowed them to use the room?`,[`A shop owner`,`A young reader`,`Their English teacher`,`The community centre manager`],3,`Đoạn 1: "The manager liked their idea and gave them permission to use the room...".`],
+      [`What did some parents give the group?`,[`Cushions`,`Computers`,`Tickets`,`Paintbrushes`],0,`Đoạn 2: "Some parents gave them cushions."`],
+      [`The word “shy” is closest in meaning to _____.`,[`ready to leave`,`very angry`,`extremely noisy`,`nervous about talking to others`],3,`"shy" nghĩa là rụt rè, ngại ngùng khi giao tiếp với người khác.`],
+      [`What is the main lesson of the project?`,[`Only rich people can volunteer.`,`Children do not enjoy reading.`,`Every volunteer must buy new books.`,`People can help others by sharing time and skills.`],3,`Đoạn cuối: hoạt động cộng đồng không chỉ là cho tiền mà có thể chia sẻ thời gian, kỹ năng và ý tưởng.`]
+    ]
+  },
+  {
+    title:`Passage 04 – A small garden for everyone`,
+    text:`There was a piece of empty land behind a community centre in Hoa's neighbourhood. It had some grass, but nobody used it. Last spring, the centre asked local families to help make it into a shared garden. Hoa and four classmates joined the project.\n\nOn the first morning, adults checked the area and removed things that were not safe for children to touch. The students picked up ordinary paper litter, carried empty pots and watered the plants that were already there. A neighbour brought some young tomato plants, and another neighbour gave the group flower seeds. The children wrote the plant names on signs.\n\nEach Saturday, a different group looked after the garden. Hoa's group usually came at nine o'clock. They checked the soil, watered the plants and made sure the paths were clear. Older neighbours often visited and gave the children advice. Hoa learnt that different plants need different amounts of water and light.\n\nAfter two months, the garden looked much greener. The families put a bench near the flowers, and people began stopping there to talk. When the tomatoes were ready, the volunteers shared them with the community centre kitchen. They also gave some to elderly neighbours who lived nearby.\n\nThe project was important to Hoa because she made friends with people of different ages. Before the project, she only knew a few people in her street. Now she often says hello to the gardeners. The empty land became a useful place where people could work and learn together.`,
+    qs:[
+      [`What was behind the community centre at first?`,[`A piece of empty land`,`A music hall`,`A large restaurant`,`A busy school`],0,`Đoạn 1: "There was a piece of empty land behind a community centre".`],
+      [`What did one neighbour bring?`,[`New computers`,`Young tomato plants`,`School uniforms`,`A water puppet`],1,`Đoạn 2: "A neighbour brought some young tomato plants".`],
+      [`When did Hoa's group usually come?`,[`At nine on Saturdays`,`At noon on Mondays`,`On Friday nights`,`Every evening`],0,`Đoạn 3: "Each Saturday... Hoa's group usually came at nine o'clock."`],
+      [`Who received some of the tomatoes?`,[`A sports shop`,`A film company`,`A music teacher in another town`,`Elderly neighbours`],3,`Đoạn 4: "They also gave some to elderly neighbours who lived nearby."`],
+      [`Why was the project important to Hoa?`,[`It helped her make friends of different ages.`,`It made her famous.`,`It helped her buy expensive tools.`,`It gave her a new school.`],0,`Đoạn 5: "because she made friends with people of different ages."`]
+    ]
+  },
+  {
+    title:`Passage 05 – An exhibition in the school hall`,
+    text:`Every year, the art club at Green River School holds an exhibition in the school hall. This year, the teacher asked students to create works about places that were important to them. Students could paint, draw or take photographs.\n\nLinh painted a picture of her grandparents' house in the countryside. She used warm colours to show the sunlight on the roof. Her friend Nam took photographs of the street near his home. His work was different from Linh's because it showed busy shops and people instead of a quiet garden. Both students wrote short notes to explain why they chose their subjects.\n\nBefore the exhibition, the club members worked together to arrange the pictures. They put similar works near each other and left enough space for visitors to move around. Some students designed invitation cards, while others prepared a table for comments. The teacher reminded them that the exhibition was not a competition. Visitors could like different pictures for different reasons.\n\nOn Friday afternoon, parents and students came to the hall. One parent asked Linh how she chose her colours, and she explained that the house reminded her of summer holidays. Nam was happy when a younger student said his photographs looked like the street where her family lived.\n\nAfter the event, the club discussed what went well. They decided to hold another exhibition next term. The students learnt that art can help people notice familiar places and share their own stories with others.`,
+    qs:[
+      [`What was the theme of the exhibition?`,[`Places important to students`,`Traditional recipes`,`Famous composers`,`School sports`],0,`Đoạn 1: "create works about places that were important to them."`],
+      [`What did Nam show in his photographs?`,[`Busy shops and people`,`Musical instruments`,`His grandparents' garden`,`Animals in a forest`],0,`Đoạn 2: "it showed busy shops and people instead of a quiet garden."`],
+      [`Why did the students leave space between works?`,[`To hide some pictures`,`To make a stage`,`To help visitors move around`,`To sell more tickets`],2,`Đoạn 3: "left enough space for visitors to move around."`],
+      [`The word “familiar” is closest in meaning to _____.`,[`difficult to see`,`completely new`,`very expensive`,`well known to someone`],3,`"familiar" nghĩa là quen thuộc, được biết đến rõ.`],
+      [`What did students learn from the exhibition?`,[`Every artist must use expensive materials.`,`Everyone should like the same picture.`,`Only paintings are useful.`,`Art can help people share personal stories.`],3,`Đoạn cuối: nghệ thuật giúp mọi người nhận ra nơi quen thuộc và chia sẻ câu chuyện cá nhân.`]
+    ]
+  },
+  {
+    title:`Passage 06 – Learning to play together`,
+    text:`At the beginning of the school year, Mai joined a small music group. She could play the piano, but she had never performed with other musicians. Her group included a guitarist, a violin player and two singers. Their teacher gave them a simple song to practise for the school festival.\n\nThe first practice was difficult. Mai played too quickly, and the singers could not follow her. Everyone knew the song, but they were not listening carefully to one another. The teacher asked them to stop and practise a short part of the song slowly.\n\nDuring the next few weeks, the group met twice a week after school. They learnt to count the beats together and watch for signals from the teacher. They also discussed which kind of music they wanted to perform. Mai preferred classical music to pop music, but she agreed to try a lively folk song because the whole group liked it.\n\nOn the day of the festival, Mai felt nervous. The stage was not as large as the one in the town theatre, but it looked bright and welcoming. When the song began, she listened to the singers and followed the rhythm. The performance went well, and the audience clapped at the end.\n\nMai was pleased, not because her group played perfectly, but because everyone worked together. She understood that playing music with other people was different from practising alone at home. It needed patience, careful listening and respect for other people's ideas.`,
+    qs:[
+      [`What is the main idea of the passage?`,[`Visiting a town museum`,`Buying a new piano`,`Choosing a school subject`,`Learning teamwork through music`],3,`Câu chuyện về cách Mai học cách phối hợp làm việc nhóm khi chơi nhạc cùng ban nhạc.`],
+      [`What was Mai's problem in the first practice?`,[`She arrived late.`,`She could not read.`,`She forgot her instrument.`,`She played too quickly.`],3,`Đoạn 2: "Mai played too quickly, and the singers could not follow her."`],
+      [`How often did the group practise after school?`,[`Three times a day`,`Once a month`,`Every day`,`Twice a week`],3,`Đoạn 3: "the group met twice a week after school."`],
+      [`What kind of music did Mai prefer?`,[`Classical music`,`Rock music`,`Jazz`,`Pop music`],0,`Đoạn 3: "Mai preferred classical music to pop music".`],
+      [`Why was Mai pleased after the performance?`,[`Everyone worked together.`,`She performed alone.`,`The hall was bigger than the town theatre.`,`The group won a large prize.`],0,`Đoạn 5: "not because her group played perfectly, but because everyone worked together."`]
+    ]
+  },
+  {
+    title:`Passage 07 – A puppet show for young visitors`,
+    text:`A small cultural centre in a village offers puppet shows for children at weekends. The performers use wooden puppets, colourful backgrounds and music to tell simple stories about village life. The centre also has a room where visitors can learn how puppets are made.\n\nLast Saturday, a group of students visited the centre with their art teacher. A guide welcomed them and showed them several puppets before the performance. Some puppets looked like farmers, while others looked like animals. The guide explained that the colours and movements helped the audience understand each character. He also showed the students how music could change the feeling of a scene.\n\nThe show told a story about two neighbours who worked together to prepare for a village festival. It lasted forty minutes, so it was not as long as a film. The students laughed when a funny animal appeared, and they became quiet during a gentle song. After the performance, the guide invited them to ask questions about the story and the puppets.\n\nIn the activity room, the students made simple paper puppets with the teacher's help. They worked in pairs and wrote a short conversation for their characters. Some students preferred designing the puppets to speaking, so their partners read the lines. Everyone could take part in a way that suited them.\n\nAt school the following week, the class displayed their puppets and talked about the visit. They learnt that traditional art could be both entertaining and educational. Some wanted to learn more about other Vietnamese performances.`,
+    qs:[
+      [`What does the centre offer at weekends?`,[`Entrance examinations`,`Puppet shows`,`Football matches`,`Cooking lessons`],1,`Đoạn 1: "offers puppet shows for children at weekends."`],
+      [`What did the guide explain before the performance?`,[`How to buy a camera`,`How to build a classroom`,`How to cook soup`,`How colours and movements help tell a story`],3,`Đoạn 2: "explained that the colours and movements helped the audience understand each character."`],
+      [`How long did the show last?`,[`Twenty minutes`,`Two hours`,`Four hours`,`Forty minutes`],3,`Đoạn 3: "It lasted forty minutes".`],
+      [`Which material did students use to make their puppets?`,[`Metal`,`Stone`,`Glass`,`Paper`],3,`Đoạn 4: "the students made simple paper puppets".`],
+      [`Which statement is TRUE?`,[`The students did not make anything.`,`Students could choose roles that suited them.`,`The show was longer than a film.`,`Everyone had to speak.`],1,`Đoạn 4: "Everyone could take part in a way that suited them."`]
+    ]
+  },
+  {
+    title:`Passage 08 – A family noodle soup recipe`,
+    text:`Every Sunday, Hoa's family has lunch together at her grandparents' house. Her grandfather often prepares noodle soup because it is a dish that everyone enjoys. He learnt the recipe from his mother when he was young. Although each person in the family likes slightly different ingredients, they all enjoy the warm broth.\n\nLast Sunday, Hoa arrived early to help. Her grandfather showed her a list of ingredients: rice noodles, vegetables, chicken and several kinds of herbs. They checked the kitchen and wrote down the things they still needed. At the market, Hoa asked the seller how much a kilo of chicken cost. She also helped choose fresh vegetables.\n\nBack in the kitchen, her grandfather prepared the hot food while Hoa washed the vegetables and put bowls on the table. He explained that a good broth takes time and that different families often use different recipes. Hoa wrote a few notes about the ingredients in her notebook. She wanted to remember the recipe for a school project about traditional food.\n\nAt noon, the family sat down to eat. Hoa's brother added more herbs to his bowl, while her grandmother preferred fewer. The family talked about their week. After lunch, everyone helped clear the table.\n\nHoa thinks the best part of the meal is not only the delicious food. It is also the chance to spend time together. She plans to interview her grandparents about other family dishes and make a small recipe book with pictures and English names for the ingredients.`,
+    qs:[
+      [`What is the passage mainly about?`,[`A competition at the market`,`A family meal and its special meaning`,`A visit to a music club`,`A new school canteen`],1,`Bài viết kể về bữa ăn gia đình ngày Chủ nhật và ý nghĩa sum họp của nó.`],
+      [`Who taught Hoa's grandfather the recipe?`,[`His mother`,`His friend`,`His teacher`,`His daughter`],0,`Đoạn 1: "He learnt the recipe from his mother when he was young."`],
+      [`What did Hoa ask the seller?`,[`The time of the next lesson`,`The price of a kilo of chicken`,`The name of a musician`,`The location of a school`],1,`Đoạn 2: "Hoa asked the seller how much a kilo of chicken cost."`],
+      [`Why did Hoa write notes about ingredients?`,[`For a music show`,`For a school project`,`For a sports club`,`For an entrance examination`],1,`Đoạn 3: "She wanted to remember the recipe for a school project about traditional food."`],
+      [`What does Hoa value most about the meal?`,[`The large kitchen`,`The shopping bag`,`The chance to spend time with family`,`The high price of the food`],2,`Đoạn cuối: "It is also the chance to spend time together."`]
+    ]
+  },
+  {
+    title:`Passage 09 – Lunch choices at school`,
+    text:`At Sunflower School, students used to have only two choices for lunch: rice with meat or noodle soup. Some students enjoyed these meals, but others wanted more variety. The school asked a group of students to collect ideas from their classmates and share them with the canteen staff.\n\nThe group prepared a short questionnaire. They asked students what dishes they liked, what drinks they usually ordered and whether they had any food allergies. They also asked what students thought about the waiting time at the counter. More than one hundred students answered the questions.\n\nThe results showed that many students liked the existing meals but wanted more vegetable dishes and fruit choices. Some also wanted clear information about the ingredients in each dish. The canteen staff met the group and explained that the kitchen had limited space, so it could not prepare every suggested dish on the same day. Together they decided to introduce a weekly menu with a few different choices each day.\n\nThe new menu included rice dishes, vegetable soup, omelettes and fresh fruit. The staff put the prices and main ingredients on a board near the counter. Students could read the board before choosing their lunch, and the lines moved more quickly.\n\nAfter one month, the group asked classmates about the changes. Most students liked having more choices and clearer information. The group learnt that improving school meals required listening to different needs and working with the people who prepared the food.`,
+    qs:[
+      [`Why did the school collect students' ideas?`,[`To change the school timetable`,`To organise a concert`,`To improve lunch choices`,`To build an art gallery`],2,`Đoạn 1: học sinh muốn thực đơn bữa trưa đa dạng hơn nên nhà trường thu thập ý kiến.`],
+      [`How many students answered the questions?`,[`Fewer than twenty`,`Exactly ten`,`More than one hundred`,`About five hundred`],2,`Đoạn 2: "More than one hundred students answered the questions."`],
+      [`What limited the number of dishes the staff could make?`,[`The length of lessons`,`The weather`,`The size of the kitchen`,`The number of music rooms`],2,`Đoạn 3: "the kitchen had limited space, so it could not prepare every suggested dish...".`],
+      [`Where were prices and ingredients displayed?`,[`On a board near the counter`,`In the school garden`,`On the gym floor`,`On a library shelf`],0,`Đoạn 4: "put the prices and main ingredients on a board near the counter."`],
+      [`What did the group learn?`,[`Only students can make decisions.`,`Good changes require listening and cooperation.`,`Every student likes the same food.`,`School meals should never change.`],1,`Đoạn cuối: cải thiện bữa ăn đòi hỏi lắng nghe nhu cầu và hợp tác với nhân viên căng tin.`]
+    ]
+  },
+  {
+    title:`Passage 10 – The story behind a food fair`,
+    text:`Every autumn, a community centre in a small town holds a food fair. Families bring dishes that are special to them and put information cards beside the food. Visitors can learn about the ingredients, the places where the dishes are popular and the occasions when people usually eat them.\n\nThis year, Mai and her classmates helped at the fair. Their teacher asked them to prepare short descriptions in English for dishes. One group wrote about spring rolls, another described a noodle soup, and Mai's group chose pancakes made with a family recipe. They asked the cooks about the ingredients and practised quantities such as a teaspoon of salt or a hundred grams of flour.\n\nOn the morning of the fair, the students arrived early. They put the cards on the tables and prepared a small map of the food stalls. Visitors received the map at the entrance. The cooks answered questions about the dishes, and the students helped visitors read the English descriptions. They also reminded people to check ingredient information when choosing food.\n\nMai met an older woman who told her about a dish that her family often prepared for special occasions. Mai wrote down the name. She was surprised that a food fair could help people share memories as well as recipes.\n\nAfter the event, the students made a class booklet with their descriptions and drawings. They learnt useful food vocabulary and understood that traditional dishes can tell stories about families and communities.`,
+    qs:[
+      [`What is the fair mainly for?`,[`Selling musical instruments`,`Collecting stamps`,`Testing students in maths`,`Sharing dishes and their stories`],3,`Hội chợ ẩm thực để các gia đình chia sẻ món ăn đặc biệt, nguyên liệu và câu chuyện đi kèm.`],
+      [`What did Mai's group describe?`,[`A glass of milk`,`Spring rolls`,`Pancakes made with a family recipe`,`Beef noodle soup`],2,`Đoạn 2: "Mai's group chose pancakes made with a family recipe."`],
+      [`What did visitors receive at the entrance?`,[`A cooking pot`,`A school textbook`,`A concert ticket`,`A map of food stalls`],3,`Đoạn 3: "prepared a small map of the food stalls. Visitors received the map at the entrance."`],
+      [`What surprised Mai?`,[`The fair helped people share memories.`,`The fair took place at night.`,`All food was free.`,`No one liked traditional food.`],0,`Đoạn 4: "She was surprised that a food fair could help people share memories as well as recipes."`],
+      [`What did students make after the event?`,[`A model school`,`A music album`,`A class booklet`,`A new kitchen`],2,`Đoạn 5: "the students made a class booklet with their descriptions and drawings."`]
+    ]
+  },
+  {
+    title:`Passage 11 – A morning at Maple School`,
+    text:`Last Friday, twenty students from Class 7A visited Maple Lower Secondary School. Their English teacher wanted them to learn about the facilities and activities at another school. They arrived at eight o'clock and met two student guides at the main gate.\n\nFirst, the guides took them to the library on the second floor. It had a quiet reading area, shelves of English books and a table for group work. The visitors noticed that the library was smaller than their own, but it had a special display of book reviews written by students. The librarian explained how students could borrow books.\n\nNext, the group visited the science laboratory and the computer room. A science teacher showed them some models and explained their use in lessons. In the computer room, the visitors learnt about a project in which students made posters about their school subjects. They then walked to the gym, where a sports club was practising for a school event.\n\nAt ten o'clock, everyone went to the school garden. The guides explained that each class looked after a small part of the garden. Students grew flowers and vegetables there and sometimes donated vegetables to a local community kitchen. The visitors asked several questions about the project.\n\nBefore leaving, Class 7A met the guides again in the school hall. They shared ideas about outdoor activities. On the way home, they discussed which ideas they could use at their own school. They particularly liked the book review display and the shared garden.`,
+    qs:[
+      [`Why did Class 7A visit Maple School?`,[`To learn about facilities and activities`,`To buy food`,`To take an entrance examination`,`To play in a concert`],0,`Đoạn 1: "wanted them to learn about the facilities and activities at another school."`],
+      [`Where was the library?`,[`On the second floor`,`Near the sports field`,`On the third floor`,`In the garden`],0,`Đoạn 2: "took them to the library on the second floor."`],
+      [`What did students make in the computer project?`,[`Wooden puppets`,`Flowerpots`,`Pancakes`,`Posters about school subjects`],3,`Đoạn 3: "students made posters about their school subjects."`],
+      [`What did each class do in the garden?`,[`Built a science laboratory`,`Bought tickets`,`Played the violin`,`Looked after a small part of it`],3,`Đoạn 4: "each class looked after a small part of the garden."`],
+      [`Which ideas did the visitors particularly like?`,[`The book review display and shared garden`,`The computer games and concert`,`The entrance exam and uniform`,`The school bus and kitchen`],0,`Đoạn cuối: "They particularly liked the book review display and the shared garden."`]
+    ]
+  },
+  {
+    title:`Passage 12 – A club that brings subjects together`,
+    text:`At Riverside Lower Secondary School, students can join an outdoor learning club on Thursday afternoons. The club meets in the school garden at three o'clock. It was started by a science teacher and an English teacher who wanted students to use what they learnt in class in real situations.\n\nAt the start of each term, the club members choose a small project. Last term, they studied the plants in the garden. They measured the height of plants in maths, learnt about leaves in science and wrote short descriptions in English. They also drew pictures of flowers in art lessons.\n\nThis term, the students are preparing a garden guide for new students. They want to make signs with the Vietnamese and English names of common plants. Some members are good at drawing, while others enjoy writing or taking photos. The teachers encourage everyone to share tasks so that each student can use a skill they enjoy.\n\nThe club has a small table in the library where members display their work. Students who do not belong to the club can read the notebooks and leave questions on cards. They sometimes invite a teacher from another subject to explain something they do not understand.\n\nMany students say the club makes school subjects more interesting. They like working outside the classroom and seeing how different lessons are connected. The teachers hope the garden guide will help new students feel welcome. They also want students to learn the names of plants they see every day.`,
+    qs:[
+      [`When does the club meet?`,[`On Monday mornings`,`On Saturday evenings`,`Every lunchtime`,`On Thursday afternoons`],3,`Đoạn 1: "join an outdoor learning club on Thursday afternoons."`],
+      [`Who started the club?`,[`Two school cooks`,`A librarian and a parent`,`A science teacher and an English teacher`,`Two student guides`],2,`Đoạn 1: "started by a science teacher and an English teacher".`],
+      [`What did students measure last term?`,[`The height of plants`,`The length of the library`,`The size of the gym`,`The price of food`],0,`Đoạn 2: "They measured the height of plants in maths".`],
+      [`Where do members display their work?`,[`At the bus station`,`On the main gate`,`At a table in the library`,`In the kitchen`],2,`Đoạn 4: "has a small table in the library where members display their work."`],
+      [`What is the main benefit of the club?`,[`It teaches only drawing.`,`It gives every member the same task.`,`It replaces all classroom lessons.`,`It connects different school subjects with real activities.`],3,`Đoạn cuối: học sinh thấy các môn học kết nối với nhau qua hoạt động thực tế.`]
+    ]
+  }
+];
+
+const CONV_QS = [
+  [`a. A: That sounds creative.\nb. B: I enjoy making models.\nc. A: What do you like doing in your free time?`,[`c – a – b`,`a – c – b`,`c – b – a`,`b – a – c`],2,`Hỏi sở thích (c) → Trả lời thích làm mô hình (b) → Khen ngợi sáng tạo (a).`],
+  [`a. B: You should take a short break.\nb. A: My eyes feel tired after reading.\nc. A: Thanks for your advice.`,[`c – a – b`,`b – a – c`,`a – c – b`,`c – b – a`],1,`Than mỏi mắt (b) → Khuyên nghỉ ngắn (a) → Cảm ơn lời khuyên (c).`],
+  [`a. A: We donated fifty books last week.\nb. B: What wonderful work!\nc. A: Thank you. We hope to donate more.`,[`a – b – c`,`c – a – b`,`c – b – a`,`a – c – b`],0,`Kể việc quyên góp sách (a) → Khen ngợi (b) → Cảm ơn và nói mong muốn tiếp tục (c).`],
+  [`a. A: Which do you prefer, painting or singing?\nb. A: Shall we visit an art gallery then?\nc. B: I prefer painting.`,[`b – c – a`,`c – a – b`,`a – c – b`,`c – b – a`],2,`Hỏi thích vẽ hay hát (a) → Chọn vẽ (c) → Rủ đi phòng tranh (b).`],
+  [`a. A: How about going to the puppet show?\nb. B: Great idea! What time does it begin?\nc. A: At seven this evening.`,[`b – a – c`,`a – b – c`,`c – a – b`,`a – c – b`],1,`Rủ đi xem múa rối (a) → Đồng ý và hỏi giờ (b) → Trả lời giờ bắt đầu (c).`],
+  [`a. A: How much is a bowl of noodle soup?\nb. A: One bowl, please.\nc. B: It is 35,000 dong.`,[`a – c – b`,`b – c – a`,`b – a – c`,`c – a – b`],0,`Hỏi giá (a) → Báo giá 35.000đ (c) → Gọi một tô (b).`],
+  [`a. A: Would you like some orange juice?\nb. B: Yes, please.\nc. A: Here is your juice.`,[`c – a – b`,`a – c – b`,`b – a – c`,`a – b – c`],3,`Mời nước cam (a) → Đồng ý (b) → Đưa nước cho khách (c).`],
+  [`a. A: Where is the school library?\nb. B: It is on the second floor.\nc. A: Thanks. I will go there now.`,[`b – c – a`,`c – b – a`,`a – c – b`,`a – b – c`],3,`Hỏi vị trí thư viện (a) → Chỉ đường tầng hai (b) → Cảm ơn và đi đến đó (c).`],
+  [`a. B: At three on Fridays.\nb. A: Wonderful. I can join then.\nc. A: When does the art club meet?`,[`a – c – b`,`b – a – c`,`c – a – b`,`a – b – c`],2,`Hỏi lịch họp câu lạc bộ (c) → Trả lời thứ Sáu lúc 3h (a) → Đáp có thể tham gia (b).`],
+  [`a. A: Can you tell me more about your school?\nb. A: That sounds interesting.\nc. B: It has a modern science laboratory.`,[`a – c – b`,`b – c – a`,`c – a – b`,`b – a – c`],0,`Hỏi thêm về trường (a) → Kể có phòng thí nghiệm hiện đại (c) → Bày tỏ thú vị (b).`],
+  [`a. B: Yes, especially old postcards.\nb. A: Who do you share your hobby with?\nc. A: Do you enjoy collecting things?\nd. B: My grandfather.`,[`a – b – d – c`,`c – a – b – d`,`c – b – a – d`,`d – c – a – b`],1,`Hỏi có thích sưu tầm không (c) → Xác nhận thích bưu thiếp cũ (a) → Hỏi chia sẻ cùng ai (b) → Trả lời ông nội (d).`],
+  [`a. B: Why not bring a reusable bottle?\nb. B: At the water station near our classroom.\nc. A: I often forget to drink water at school.\nd. A: Good idea. Where can I refill it?`,[`c – b – a – d`,`d – b – c – a`,`c – a – d – b`,`b – c – d – a`],2,`Nêu vấn đề quên uống nước (c) → Gợi ý mang chai tái sử dụng (a) → Hỏi chỗ lấy nước (d) → Chỉ trạm nước gần lớp (b).`],
+  [`a. A: What did your club do last Sunday?\nb. B: Yes, fifteen of us.\nc. B: We cleaned the community library.\nd. A: That is great! Did many students help?`,[`c – a – b – d`,`b – a – d – c`,`a – c – d – b`,`c – d – b – a`],2,`Hỏi việc làm Chủ nhật trước (a) → Trả lời dọn thư viện (c) → Khen và hỏi số lượng tham gia (d) → Xác nhận 15 bạn (b).`],
+  [`a. A: It is on Saturday evening.\nb. A: Would you like to go to the concert?\nc. B: Great. See you then.\nd. B: Yes, I would. When is it?`,[`d – b – a – c`,`d – b – c – a`,`b – a – d – c`,`b – d – a – c`],3,`Mời đi hòa nhạc (b) → Đồng ý và hỏi khi nào (d) → Báo tối thứ Bảy (a) → Hẹn gặp (c).`],
+  [`a. B: Yes, I will display it on Friday.\nb. A: What are you painting?\nc. A: Is it for the school exhibition?\nd. B: A picture of my grandparents.`,[`a – c – d – b`,`b – d – c – a`,`c – d – a – b`,`c – a – b – d`],1,`Hỏi đang vẽ gì (b) → Trả lời vẽ ông bà (d) → Hỏi có phải cho triển lãm trường (c) → Xác nhận trưng bày thứ Sáu (a).`],
+  [`a. B: Because I enjoy its traditional sounds.\nb. B: I prefer folk music.\nc. A: Why do you like it?\nd. A: Do you prefer folk music or rock music?`,[`d – b – c – a`,`d – c – b – a`,`c – d – b – a`,`a – d – b – c`],0,`Hỏi thích nhạc dân gian hay rock (d) → Chọn dân gian (b) → Hỏi lý do (c) → Giải thích thích âm thanh truyền thống (a).`],
+  [`a. A: What would you like to order?\nb. B: An omelette, please.\nc. B: A glass of water, please.\nd. A: Would you like anything to drink?`,[`a – c – b – d`,`d – b – c – a`,`c – a – b – d`,`a – b – d – c`],3,`Hỏi gọi món (a) → Gọi trứng tráng (b) → Hỏi đồ uống (d) → Gọi ly nước (c).`],
+  [`a. B: About 100 millilitres.\nb. A: And how much milk?\nc. A: How many eggs do we need?\nd. B: Three eggs.`,[`c – a – d – b`,`c – d – b – a`,`a – d – b – c`,`b – c – d – a`],1,`Hỏi cần bao nhiêu trứng (c) → Trả lời 3 quả (d) → Hỏi lượng sữa (b) → Trả lời 100ml (a).`],
+  [`a. B: We will visit its library and gym.\nb. A: Are you going to visit a school tomorrow?\nc. A: Can you tell me what you will see there?\nd. B: Yes, Maple School.`,[`d – b – a – c`,`b – d – c – a`,`d – b – c – a`,`b – a – d – c`],1,`Hỏi ngày mai có đi thăm trường không (b) → Trả lời có, trường Maple (d) → Hỏi sẽ xem gì (c) → Trả lời thư viện và nhà thể chất (a).`],
+  [`a. A: What time does your maths lesson start?\nb. B: At eight o'clock.\nc. B: In room 203.\nd. A: Where do you have it?`,[`b – d – c – a`,`a – b – d – c`,`d – b – a – c`,`c – d – b – a`],1,`Hỏi giờ học toán (a) → Trả lời 8 giờ (b) → Hỏi học ở đâu (d) → Trả lời phòng 203 (c).`]
+];
+
+const REWRITE_QS = [
+  [`My sister likes collecting coins.`,`My sister enjoys`,[`collecting coins.`],`Sau "enjoy" dùng V-ing tương đương "like + V-ing".`],
+  [`Gardening is my favourite hobby.`,`I like`,[`gardening.`,`gardening very much.`],`Chủ ngữ "Gardening" chuyển thành tân ngữ sau "I like".`],
+  [`Nam does not like playing chess.`,`Nam dislikes`,[`playing chess.`],`"does not like" = "dislikes" (không thích), theo sau bởi V-ing.`],
+  [`Does Mai like drawing pictures?`,`Does Mai enjoy`,[`drawing pictures?`],`"like + V-ing" viết lại thành "enjoy + V-ing".`],
+  [`I spend an hour reading every evening.`,`It takes me`,[`an hour to read every evening.`],`Cấu trúc: spend + thời gian + V-ing = It takes + O + thời gian + to V.`],
+  [`Lan's hobby is taking photos.`,`Lan likes`,[`taking photos.`],`Sở thích của Lan là... = Lan thích làm gì (Lan likes + V-ing).`],
+  [`It is a good idea to wash your hands before meals.`,`You should`,[`wash your hands before meals.`],`"It is a good idea to V" = "You should + V nguyên thể".`],
+  [`It is not a good idea to read in dim light.`,`You shouldn't`,[`read in dim light.`],`"It is not a good idea to V" = "You shouldn't + V nguyên thể".`],
+  [`Remember to bring a hat when you go out in the sun.`,`Don't forget`,[`to bring a hat when you go out in the sun.`],`"Remember to V" = "Don't forget to V" (đừng quên làm gì).`],
+  [`Getting enough sleep is good for your health.`,`It is good for your health`,[`to get enough sleep.`],`Chủ ngữ V-ing đổi thành chủ ngữ giả "It is good for your health + to V".`],
+  [`My brother and I are both active.`,`Both my brother`,[`and I are active.`],`Cấu trúc: Both A and B + động từ số nhiều (are).`],
+  [`You should avoid touching your face with dirty hands.`,`You shouldn't`,[`touch your face with dirty hands.`],`"should avoid + V-ing" (nên tránh) = "shouldn't + V nguyên thể".`],
+  [`We gave books to a village school last month.`,`We donated`,[`books to a village school last month.`],`"gave ... to" (tặng/cho) viết lại với "donated ... to" (quyên góp).`],
+  [`The club collected litter in the park yesterday.`,`The club picked`,[`up litter in the park yesterday.`],`"collected litter" = "picked up litter" (nhặt rác).`],
+  [`Our class taught younger children English last summer.`,`Our class tutored`,[`younger children in English last summer.`,`younger children English last summer.`],`"taught" (dạy) viết lại với động từ "tutored" (kèm cặp/dạy thêm).`],
+  [`The volunteers began their work at eight yesterday.`,`The volunteers started`,[`their work at eight yesterday.`],`"began" = "started" (bắt đầu, quá khứ đơn).`],
+  [`They started the project two weeks ago.`,`The project began`,[`two weeks ago.`],`Chuyển chủ ngữ sang "The project" cùng động từ quá khứ "began".`],
+  [`The piano is more expensive than the guitar.`,`The guitar is not`,[`as expensive as the piano.`,`so expensive as the piano.`],`So sánh hơn chuyển sang so sánh không bằng: not as + adj + as.`],
+  [`This concert is shorter than the last one.`,`The last concert is not`,[`as short as this one.`,`as short as this concert.`],`Buổi hòa nhạc trước không ngắn bằng buổi này: not as short as.`],
+  [`My drawing is different from yours.`,`My drawing is not`,[`the same as yours.`,`like yours.`],`"different from" = "not the same as" hoặc "not like".`],
+  [`This portrait is like that one.`,`This portrait is similar`,[`to that one.`],`"is like" (giống) = "is similar to" (tương tự với).`],
+  [`Folk music is more interesting to me than pop music.`,`I prefer`,[`folk music to pop music.`],`Thích A hơn B dùng cấu trúc: prefer A to B.`],
+  [`The two paintings are equally beautiful.`,`The first painting is`,[`as beautiful as the second one.`,`as beautiful as the second painting.`],`Đẹp ngang nhau → so sánh bằng: as beautiful as the second one.`],
+  [`The film is longer than the puppet show.`,`The puppet show is not`,[`as long as the film.`,`so long as the film.`],`So sánh hơn → so sánh không bằng: not as long as the film.`],
+  [`I like drawing better than singing.`,`I prefer`,[`drawing to singing.`],`"like A better than B" = "prefer A to B".`],
+  [`Let's go to the art gallery.`,`How about`,[`going to the art gallery?`],`Câu đề nghị "Let's + V" = "How about + V-ing?".`],
+  [`The new camera is not as heavy as the old one.`,`The old camera is`,[`heavier than the new one.`,`heavier than the new camera.`],`Đảo ngược so sánh không bằng thành so sánh hơn: heavier than.`],
+  [`The music room and the art room are not the same.`,`The music room is`,[`different from the art room.`],`"not the same" = "different from" (khác với).`],
+  [`My sister sings better than I do.`,`I do not sing`,[`as well as my sister.`,`so well as my sister.`],`Trạng từ của "good/better" là "well" trong so sánh bằng: not sing as well as.`],
+  [`What is the price of a bowl of pho?`,`How much`,[`is a bowl of pho?`,`does a bowl of pho cost?`],`"What is the price of...?" = "How much is...?" hoặc "How much does... cost?".`],
+  [`There is no milk in the bottle.`,`There isn't`,[`any milk in the bottle.`],`Câu phủ định dùng "any" thay cho "no": There isn't any milk.`],
+  [`We have lots of eggs in the fridge.`,`We have a lot`,[`of eggs in the fridge.`],`"lots of" tương đương hoàn toàn với "a lot of".`],
+  [`How much does this sandwich cost?`,`How much is`,[`this sandwich?`],`"How much does X cost?" = "How much is X?".`],
+  [`The bottle contains one litre of water.`,`There is`,[`one litre of water in the bottle.`],`Chuyển sang cấu trúc tồn tại "There is ... in the bottle".`],
+  [`There are no apples in the basket.`,`There aren't`,[`any apples in the basket.`],`"There are no..." = "There aren't any...".`],
+  [`What is the price of two kilos of beef?`,`How much do`,[`two kilos of beef cost?`],`Chủ ngữ số nhiều "two kilos of beef" dùng trợ động từ "do" + "cost?".`],
+  [`There are a lot of dishes on the menu.`,`There are lots`,[`of dishes on the menu.`],`"a lot of" = "lots of".`],
+  [`How many eggs are there in the carton?`,`What is the number`,[`of eggs in the carton?`],`"How many + N...?" = "What is the number of + N...?".`],
+  [`A glass of lemonade costs 15,000 dong.`,`The price of`,[`a glass of lemonade is 15,000 dong.`],`Chuyển sang danh từ "The price of ... is ...".`],
+  [`Our English class begins at eight.`,`Our English class starts`,[`at eight.`],`"begins" = "starts" (bắt đầu).`],
+  [`The library is on the floor above the first floor.`,`The library is on`,[`the second floor.`],`Tầng ngay trên tầng 1 (first floor) là tầng 2 (the second floor).`],
+  [`There is a gym in our school.`,`Our school has`,[`a gym.`],`"There is X in Y" = "Y has X".`],
+  [`Our school has twenty classrooms.`,`There are`,[`twenty classrooms in our school.`],`"Y has X" (số nhiều) = "There are X in Y".`],
+  [`The class is on Monday and on Friday.`,`We have the class`,[`on Monday and Friday.`,`twice a week, on Monday and Friday.`],`Chuyển chủ ngữ sang "We have the class on Monday and Friday.".`],
+  [`The meeting begins at twelve o'clock in the middle of the day.`,`The meeting begins at`,[`noon.`],`12 giờ trưa ("twelve o'clock in the middle of the day") = "noon".`],
+  [`There are three posters on the wall.`,`The wall has`,[`three posters on it.`,`three posters.`],`Chuyển sang chủ ngữ "The wall has three posters (on it).".`],
+  [`Where is your science lesson?`,`Where do`,[`you have your science lesson?`],`Hỏi địa điểm học môn gì dùng "Where do you have...?".`],
+  [`When is your English lesson?`,`When do`,[`you have your English lesson?`],`Hỏi thời gian học môn gì dùng "When do you have...?".`],
+  [`Can you give me more information about your school?`,`Can you tell`,[`me more about your school?`],`"give me more information about" = "tell me more about".`],
+  [`The school garden is behind the library.`,`The library is`,[`in front of the school garden.`],`Vườn ở phía sau thư viện → Thư viện ở phía trước (in front of) vườn.`]
+];
+
+const COMBINE_QS = [
+  [`Mai loves reading. Her brother loves reading too.`,`Both`,[`Mai and her brother love reading.`],`Dùng "Both A and B + V nguyên thể (love)".`],
+  [`I enjoy drawing. I enjoy taking photos.`,`I enjoy`,[`drawing and taking photos.`],`Gộp hai tân ngữ V-ing bằng "and".`],
+  [`Lan collects stamps. Lan collects postcards.`,`Lan collects`,[`stamps and postcards.`],`Gộp hai danh từ tân ngữ bằng "and".`],
+  [`My hobby is gardening. My hobby is making models too.`,`My hobbies`,[`are gardening and making models.`],`Chủ ngữ số nhiều "My hobbies" đi với "are".`],
+  [`Nam likes football. Nam doesn't like chess. (but)`,`Nam likes`,[`football, but he doesn't like chess.`,`football but doesn't like chess.`],`Nối hai mệnh đề trái ngược bằng ", but".`],
+  [`My dad walks every morning. My mum walks every morning.`,`Both`,[`my dad and my mum walk every morning.`],`Dùng "Both A and B + V số nhiều (walk)".`],
+  [`You should wash your hands. You should keep your desk clean.`,`You should`,[`wash your hands and keep your desk clean.`],`Gộp hai cụm động từ sau "You should" bằng "and".`],
+  [`The classroom is bright. The classroom is tidy.`,`The classroom is`,[`bright and tidy.`],`Gộp hai tính từ bằng "and".`],
+  [`I drink water at lunch. I drink water at dinner.`,`I drink`,[`water at lunch and dinner.`,`water at lunch and at dinner.`],`Gộp hai cụm thời gian bằng "and".`],
+  [`We avoid touching our faces with dirty hands. We avoid reading in dim light.`,`We avoid`,[`touching our faces with dirty hands and reading in dim light.`],`Gộp hai cụm V-ing sau "avoid" bằng "and".`],
+  [`My sister likes fruit. My sister likes vegetables.`,`My sister likes`,[`fruit and vegetables.`],`Gộp hai danh từ sau "likes" bằng "and".`],
+  [`We picked up litter. We watered the flowers. (and)`,`We`,[`picked up litter and watered the flowers.`],`Nối hai hành động quá khứ cùng chủ ngữ bằng "and".`],
+  [`Lan donated books. Nam donated books too.`,`Both`,[`Lan and Nam donated books.`],`Dùng "Both Lan and Nam + donated books".`],
+  [`The club visited a nursing home. The club sang songs there.`,`The club`,[`visited a nursing home and sang songs there.`],`Nối hai động từ quá khứ cùng chủ ngữ bằng "and".`],
+  [`They collected bottles. They recycled them. (and)`,`They`,[`collected bottles and recycled them.`],`Nối hai động từ quá khứ bằng "and".`],
+  [`We taught English on Saturday. We taught English on Sunday.`,`We taught`,[`English on Saturday and Sunday.`],`Gộp hai ngày cuối tuần bằng "and".`],
+  [`Mai wrote cards. Hoa wrote cards.`,`Both`,[`Mai and Hoa wrote cards.`],`Dùng "Both Mai and Hoa + wrote cards".`],
+  [`The guitar costs 1 million dong. The violin costs 2 million dong. (not as... as)`,`The guitar`,[`is not as expensive as the violin.`,`doesn't cost as much as the violin.`],`Ghi chú giá thấp hơn → so sánh không bằng: is not as expensive as.`],
+  [`The first film lasts ninety minutes. The second film also lasts ninety minutes. (as... as)`,`The first film`,[`is as long as the second one.`,`lasts as long as the second film.`,`is as long as the second film.`],`Thời lượng bằng nhau → as long as.`],
+  [`This portrait is colourful. That portrait is equally colourful. (as... as)`,`This portrait`,[`is as colourful as that one.`,`is as colourful as that portrait.`],`So sánh bằng với tính từ dài: is as colourful as.`],
+  [`The first show lasts an hour. The second show lasts two hours. (not as... as)`,`The first show`,[`is not as long as the second one.`,`is not as long as the second show.`],`1 giờ ngắn hơn 2 giờ → is not as long as.`],
+  [`My picture shows mountains. Your picture shows the sea. (different from)`,`My picture`,[`is different from yours.`,`is different from your picture.`],`Cấu trúc khác biệt: is different from yours.`],
+  [`Lan likes folk music. She likes pop music less. (prefer)`,`Lan`,[`prefers folk music to pop music.`],`Chủ ngữ số ít "Lan" → prefers A to B.`],
+  [`The art room is large. The music room is equally large.`,`The art room`,[`is as large as the music room.`],`So sánh bằng: is as large as.`],
+  [`The first ticket costs 50,000 dong. The second costs 30,000 dong.`,`The second ticket`,[`is cheaper than the first one.`,`is not as expensive as the first one.`],`Vé thứ hai rẻ hơn hoặc không đắt bằng vé thứ nhất.`],
+  [`Mai likes painting. She likes taking photos less. (prefer)`,`Mai`,[`prefers painting to taking photos.`],`Dùng "prefers + V-ing + to + V-ing".`],
+  [`This painting shows a river. That painting shows the same river in the same way. (like)`,`This painting`,[`is like that one.`,`is like that painting.`],`Giống nhau dùng "is like that one".`],
+  [`The stage is small. The music room is bigger. (not as... as)`,`The stage`,[`is not as big as the music room.`],`Sân khấu không lớn bằng phòng nhạc → is not as big as.`],
+  [`There are some eggs in the fridge. There is some milk in the fridge. (and)`,`There are some eggs`,[`and some milk in the fridge.`],`Gộp hai danh từ tồn tại trong tủ lạnh bằng "and".`],
+  [`We need two carrots. We need three potatoes.`,`We need`,[`two carrots and three potatoes.`],`Gộp hai danh từ chỉ số lượng nguyên liệu bằng "and".`],
+  [`I'd like a bowl of pho. I'd like a glass of water.`,`I'd like`,[`a bowl of pho and a glass of water.`],`Gộp hai món gọi bằng "and".`],
+  [`There is no sugar in the cupboard. There is no salt in the cupboard. (any)`,`There isn't`,[`any sugar or salt in the cupboard.`],`Câu phủ định dùng "any ... or ..." để nối hai danh từ không có.`],
+  [`Mai bought a kilo of beef. Mai bought a litre of milk.`,`Mai bought`,[`a kilo of beef and a litre of milk.`],`Gộp hai cụm danh từ sau "bought" bằng "and".`],
+  [`The soup contains carrots. The soup contains onions.`,`The soup contains`,[`carrots and onions.`],`Gộp hai nguyên liệu bằng "and".`],
+  [`We have lots of bananas. We have lots of apples. (a lot of)`,`We have`,[`a lot of bananas and apples.`],`"lots of" đổi thành "a lot of" và gộp hai loại quả.`],
+  [`The café sells tea. The café sells orange juice.`,`The café sells`,[`tea and orange juice.`],`Gộp hai đồ uống bằng "and".`],
+  [`He needs some flour. He needs some butter.`,`He needs`,[`some flour and butter.`,`some flour and some butter.`],`Gộp hai nguyên liệu cần thiết bằng "and".`],
+  [`A sandwich costs 20,000 dong. A glass of juice costs 15,000 dong. (and)`,`A sandwich`,[`costs 20,000 dong, and a glass of juice costs 15,000 dong.`],`Nối hai mệnh đề độc lập bằng ", and".`],
+  [`I don't have any eggs. I don't have any milk.`,`I don't have`,[`any eggs or milk.`],`Trong câu phủ định nối hai danh từ không có bằng "or".`],
+  [`We have maths on Monday. We have maths on Wednesday.`,`We have maths`,[`on Monday and Wednesday.`],`Gộp hai thứ trong tuần bằng "and".`],
+  [`The library is on the second floor. The art room is on the second floor.`,`Both`,[`the library and the art room are on the second floor.`],`"Both A and B" đi với động từ số nhiều "are".`],
+  [`We meet at eight. We meet at the school gate.`,`We meet`,[`at eight at the school gate.`,`at the school gate at eight.`],`Kết hợp trạng ngữ chỉ giờ và nơi chốn.`],
+  [`My school has a gym. It has a science lab.`,`My school has`,[`a gym and a science lab.`],`Gộp hai cơ sở vật chất bằng "and".`],
+  [`The English lesson begins at nine. The lesson is on Friday.`,`The English lesson`,[`begins at nine on Friday.`],`Ghép thời gian giờ và thứ vào một câu.`],
+  [`There are two maps on the wall. There is a clock on the wall.`,`There are`,[`two maps and a clock on the wall.`],`Động từ chia theo danh từ gần nhất số nhiều "two maps" → There are.`],
+  [`We study in the library. We read books there. (and)`,`We`,[`study and read books in the library.`],`Gộp hai hoạt động tại thư viện bằng "and".`],
+  [`The club meets in the garden. It meets on Saturdays.`,`The club meets`,[`in the garden on Saturdays.`],`Ghép nơi chốn (in the garden) và thời gian (on Saturdays).`],
+  [`Our school opens at seven. It closes at five.`,`Our school`,[`opens at seven and closes at five.`],`Nối hai động từ hiện tại đơn cùng chủ ngữ bằng "and".`],
+  [`The students play games at break time. They talk with friends at break time.`,`The students`,[`play games and talk with friends at break time.`],`Nối hai hành động cùng lúc bằng "and".`],
+  [`The school fair is on 15 May. It is at noon.`,`The school fair`,[`is on 15 May at noon.`,`is at noon on 15 May.`],`Ghép ngày và giờ diễn ra hội chợ.`]
+];
+
+const SECTIONS = [
+  { id:`lex_pron`, major:`I. LEXICO – GRAMMAR`, short:`1. Pronunciation`, title:`1. Pronunciation (30 câu)`, desc:`Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.`, type:`mcq`, items:PRON_QS },
+  { id:`lex_vocab`, major:`I. LEXICO – GRAMMAR`, short:`2. Vocabulary & Grammar`, title:`2. Vocabulary, grammar and communication (100 câu)`, desc:`Chọn đáp án đúng A, B, C hoặc D để hoàn thành câu hoặc đoạn hội thoại.`, type:`mcq`, items:VOCAB_QS },
+  { id:`lex_ann`, major:`I. LEXICO – GRAMMAR`, short:`3. Announcements & Ads`, title:`3. Announcements and advertisements (12 bài · 36 câu)`, desc:`Đọc các thông báo/quảng cáo và chọn phương án đúng điền vào chỗ trống.`, type:`passage_mcq`, passages:ANNOUNCE_PASSAGES },
+  { id:`read_cloze`, major:`II. READING`, short:`1. Cloze test`, title:`1. Cloze test (12 bài · 60 câu)`, desc:`Đọc đoạn văn và chọn từ đúng điền vào mỗi chỗ trống.`, type:`passage_mcq`, passages:CLOZE_PASSAGES },
+  { id:`read_comp`, major:`II. READING`, short:`2. Reading comprehension`, title:`2. Reading comprehension (12 bài · 60 câu)`, desc:`Đọc đoạn văn và chọn câu trả lời đúng cho mỗi câu hỏi.`, type:`passage_mcq`, passages:RC_PASSAGES },
+  { id:`write_conv`, major:`III. WRITING`, short:`1. Conversation arrangement`, title:`1. Conversation arrangement (20 câu)`, desc:`Chọn thứ tự sắp xếp đúng để tạo thành đoạn hội thoại có nghĩa.`, type:`mcq`, items:CONV_QS },
+  { id:`write_rewr`, major:`III. WRITING`, short:`2. Sentence rewriting`, title:`2. Sentence rewriting (50 câu)`, desc:`Viết lại phần tiếp theo của câu sao cho nghĩa không đổi, bắt đầu bằng từ gợi ý.`, type:`write`, items:REWRITE_QS },
+  { id:`write_comb`, major:`III. WRITING`, short:`3. Sentence combining`, title:`3. Sentence combining (50 câu)`, desc:`Kết hợp hai câu thành một câu hoàn chỉnh, bắt đầu bằng từ gợi ý.`, type:`write`, items:COMBINE_QS }
+];
+
+// === XÂY DỰNG DANH SÁCH CÂU HỎI CHUẨN HÓA ===
+const ALL_QUESTIONS = [];
+const SECTION_MAP = {};
+
+(function buildIndex() {
+  let globalIdx = 0;
+  SECTIONS.forEach(function(sec) {
+    sec.qIds = [];
+    if (sec.type === `mcq`) {
+      sec.items.forEach(function(it, idx) {
+        const qId = sec.id + `_` + (idx + 1);
+        const qObj = {
+          id: qId, num: idx + 1, secId: sec.id, major: sec.major, secShort: sec.short,
+          kind: `mcq`, prompt: sec.id === `lex_pron` ? `Chọn từ có phần gạch chân phát âm khác:` : it[0],
+          options: it[1], answer: it[2], explain: it[3], passageIdx: -1
+        };
+        ALL_QUESTIONS.push(qObj);
+        sec.qIds.push(qId);
+        globalIdx++;
+      });
+    } else if (sec.type === `passage_mcq`) {
+      let localNum = 1;
+      sec.passages.forEach(function(p, pIdx) {
+        p.qIds = [];
+        p.qs.forEach(function(it, qIdx) {
+          const qId = sec.id + `_` + (pIdx + 1) + `_` + (qIdx + 1);
+          const qObj = {
+            id: qId, num: localNum++, labelNum: (pIdx + 1) + `.` + (qIdx + 1),
+            secId: sec.id, major: sec.major, secShort: sec.short,
+            kind: `mcq`, prompt: it[0], options: it[1], answer: it[2], explain: it[3], passageIdx: pIdx
+          };
+          ALL_QUESTIONS.push(qObj);
+          sec.qIds.push(qId);
+          p.qIds.push(qId);
+          globalIdx++;
+        });
+      });
+    } else if (sec.type === `write`) {
+      sec.items.forEach(function(it, idx) {
+        const qId = sec.id + `_` + (idx + 1);
+        const qObj = {
+          id: qId, num: idx + 1, secId: sec.id, major: sec.major, secShort: sec.short,
+          kind: `write`, prompt: it[0], prefix: it[1], accepted: it[2], explain: it[3], passageIdx: -1
+        };
+        ALL_QUESTIONS.push(qObj);
+        sec.qIds.push(qId);
+        globalIdx++;
+      });
+    }
+    SECTION_MAP[sec.id] = sec;
+  });
+})();
+
+const Q_BY_ID = {};
+ALL_QUESTIONS.forEach(function(q) { Q_BY_ID[q.id] = q; });
+
+// === TRẠNG THÁI ỨNG DỤNG ===
+let appState = {
+  studentName: ``,
+  studentClass: ``,
+  activeSectionId: `lex_pron`,
+  filter: `all`,
+  prefs: { mode: `instant`, font: `md`, goal: 80, hints: true },
+  answers: {},      // { qId: number | string }
+  checked: {}       // { qId: boolean } (dùng cho write và chế độ exam)
+};
+
+let saveTimer = null;
+
+function scheduleSave() {
+  const statusEl = document.getElementById(`sync-status`);
+  if (statusEl) statusEl.textContent = `Đang lưu tiến độ...`;
+  if (saveTimer) clearTimeout(saveTimer);
+  saveTimer = setTimeout(async function() {
+    try {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        await window.notebookAppApi.setAppState(appState);
+      }
+      if (statusEl) statusEl.textContent = `Đã lưu tiến độ tự động`;
+    } catch (e) {
+      if (statusEl) statusEl.textContent = `Lỗi lưu cục bộ`;
+    }
+  }, 200);
+}
+
+function normalizeText(str) {
+  return String(str || ``)
+    .trim()
+    .toLowerCase()
+    .replace(/['’]/g, `'`)
+    .replace(/don't/g, `do not`)
+    .replace(/doesn't/g, `does not`)
+    .replace(/didn't/g, `did not`)
+    .replace(/isn't/g, `is not`)
+    .replace(/aren't/g, `are not`)
+    .replace(/shouldn't/g, `should not`)
+    .replace(/can't/g, `cannot`)
+    .replace(/\s+/g, ` `)
+    .replace(/[.?!]+$/, ``);
+}
+
+function isQuestionAnswered(q) {
+  const val = appState.answers[q.id];
+  if (q.kind === `mcq`) return typeof val === `number` && (appState.prefs.mode === `instant` || appState.checked[q.id]);
+  return typeof val === `string` && val.trim().length > 0 && appState.checked[q.id];
+}
+
+function isQuestionCorrect(q) {
+  if (!isQuestionAnswered(q)) return false;
+  const val = appState.answers[q.id];
+  if (q.kind === `mcq`) return val === q.answer;
+  const norm = normalizeText(val);
+  return q.accepted.some(function(ans) { return normalizeText(ans) === norm; });
+}
+
+function computeStats() {
+  let totalDone = 0, totalCorrect = 0;
+  const byMajor = {};
+  const bySec = {};
+
+  SECTIONS.forEach(function(sec) {
+    if (!byMajor[sec.major]) byMajor[sec.major] = { total: 0, done: 0, correct: 0 };
+    bySec[sec.id] = { total: sec.qIds.length, done: 0, correct: 0 };
+    sec.qIds.forEach(function(qId) {
+      const q = Q_BY_ID[qId];
+      byMajor[sec.major].total++;
+      if (isQuestionAnswered(q)) {
+        totalDone++;
+        bySec[sec.id].done++;
+        byMajor[sec.major].done++;
+        if (isQuestionCorrect(q)) {
+          totalCorrect++;
+          bySec[sec.id].correct++;
+          byMajor[sec.major].correct++;
+        }
+      }
+    });
+  });
+
+  return { total: ALL_QUESTIONS.length, done: totalDone, correct: totalCorrect, byMajor: byMajor, bySec: bySec };
+}
+
+function renderSidebarAndKpis() {
+  const stats = computeStats();
+  const kpiDone = document.getElementById(`kpi-done`);
+  const kpiCorrect = document.getElementById(`kpi-correct`);
+  const kpiScore = document.getElementById(`kpi-score`);
+  if (kpiDone) kpiDone.textContent = stats.done + ` / ` + stats.total;
+  if (kpiCorrect) kpiCorrect.textContent = String(stats.correct);
+  const score10 = stats.total > 0 ? ((stats.correct / stats.total) * 10).toFixed(1) : `0.0`;
+  if (kpiScore) kpiScore.textContent = score10;
+
+  // Mục lục
+  const tocEl = document.getElementById(`toc-container`);
+  if (tocEl) {
+    const majorsOrder = [`I. LEXICO – GRAMMAR`, `II. READING`, `III. WRITING`];
+    let html = ``;
+    majorsOrder.forEach(function(maj) {
+      const mStat = stats.byMajor[maj];
+      html += `<div class="toc-major">`;
+      html += `<div class="toc-major-title"><span>` + maj + `</span><span>` + mStat.correct + `/` + mStat.total + `</span></div>`;
+      SECTIONS.filter(function(s) { return s.major === maj; }).forEach(function(sec) {
+        const sStat = stats.bySec[sec.id];
+        const activeCls = sec.id === appState.activeSectionId ? ` is-active` : ``;
+        const doneCls = sStat.done === sStat.total ? ` is-done` : ``;
+        html += `<button type="button" class="toc-item` + activeCls + `" onclick="selectSection('` + sec.id + `')">`;
+        html += `<span>` + sec.short + `</span>`;
+        html += `<span class="toc-badge` + doneCls + `">` + sStat.done + `/` + sStat.total + `</span>`;
+        html += `</button>`;
+      });
+      html += `</div>`;
+    });
+    tocEl.innerHTML = html;
+  }
+
+  // Bảng tổng hợp mục lớn
+  const sumBody = document.getElementById(`major-summary-body`);
+  if (sumBody) {
+    let rows = ``;
+    Object.keys(stats.byMajor).forEach(function(maj) {
+      const m = stats.byMajor[maj];
+      const pct = m.total > 0 ? Math.round((m.correct / m.total) * 100) : 0;
+      rows += `<tr><td>` + maj + `</td><td class="num">` + m.done + `/` + m.total + `</td><td class="num">` + m.correct + `</td><td class="num">` + pct + `%</td></tr>`;
+    });
+    sumBody.innerHTML = rows;
+  }
+}
+
+function shouldShowQuestion(q) {
+  if (appState.filter === `all`) return true;
+  const answered = isQuestionAnswered(q);
+  if (appState.filter === `todo`) return !answered;
+  if (appState.filter === `wrong`) return answered && !isQuestionCorrect(q);
+  return true;
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, `&amp;`)
+    .replace(/</g, `&lt;`)
+    .replace(/>/g, `&gt;`)
+    .replace(/"/g, `&quot;`);
+}
+
+function renderQuestionCard(q) {
+  const answered = isQuestionAnswered(q);
+  const correct = isQuestionCorrect(q);
+  const cardCls = answered ? (correct ? ` is-correct` : ` is-wrong`) : ``;
+  const statusCls = answered ? (correct ? `ok` : `err`) : `pending`;
+  const statusTxt = answered ? (correct ? `Đúng` : `Chưa đúng`) : `Chưa làm`;
+  const displayNum = q.labelNum ? `Câu ` + q.labelNum : `Câu ` + q.num;
+
+  let html = `<article class="question-card` + cardCls + `" id="qcard-` + q.id + `">`;
+  html += `<div class="q-top"><span class="q-index">` + displayNum + `</span><span class="q-status ` + statusCls + `">` + statusTxt + `</span></div>`;
+
+  if (q.kind === `mcq`) {
+    html += `<div class="q-prompt">` + escapeHtml(q.prompt) + `</div>`;
+    html += `<div class="options-grid">`;
+    const letters = [`A`, `B`, `C`, `D`];
+    const userChoice = appState.answers[q.id];
+    q.options.forEach(function(opt, idx) {
+      let optCls = ``;
+      if (answered) {
+        if (idx === q.answer) optCls = ` is-right`;
+        else if (idx === userChoice) optCls = ` is-wrong`;
+      } else if (idx === userChoice) {
+        optCls = ` is-selected`;
+      }
+      const optHtml = q.secId === `lex_pron` ? opt : escapeHtml(opt);
+      html += `<button type="button" class="opt-btn` + optCls + `" onclick="selectMcqOption('` + q.id + `', ` + idx + `)">`;
+      html += `<span class="opt-letter">` + letters[idx] + `</span><span>` + optHtml + `</span></button>`;
+    });
+    html += `</div>`;
+
+    if (answered) {
+      const boxCls = correct ? `is-ok` : `is-err`;
+      const ansLetter = letters[q.answer];
+      html += `<div class="explain-box ` + boxCls + `">`;
+      html += `<div class="explain-title"><span>Đáp án đúng: ` + ansLetter + `</span><button type="button" class="btn btn-secondary btn-sm" onclick="retryQuestion('` + q.id + `')">Làm lại</button></div>`;
+      html += `<div>` + escapeHtml(q.explain) + `</div></div>`;
+    }
+  } else {
+    // Write question
+    const userText = appState.answers[q.id] || ``;
+    html += `<div class="q-prompt">` + escapeHtml(q.prompt) + `</div>`;
+    html += `<div class="write-box">`;
+    html += `<div class="write-prefix">→ ` + escapeHtml(q.prefix) + ` ...</div>`;
+    html += `<div class="write-row">`;
+    html += `<input type="text" class="write-input" id="winput-` + q.id + `" value="` + escapeHtml(userText) + `" placeholder="Nhập phần còn lại của câu..." oninput="onWriteInput('` + q.id + `', this.value)" onkeydown="onWriteKeyDown(event, '` + q.id + `')">`;
+    html += `<button type="button" class="btn btn-primary btn-sm" onclick="checkWriteQuestion('` + q.id + `')">Kiểm tra</button>`;
+    if (appState.prefs.hints && !answered) {
+      html += `<button type="button" class="btn btn-secondary btn-sm" onclick="toggleHint('` + q.id + `')">Gợi ý</button>`;
+    }
+    html += `</div>`;
+    html += `<div class="inline-banner" id="hint-` + q.id + `">Gợi ý: ` + escapeHtml(q.explain) + `</div>`;
+
+    if (answered) {
+      const boxCls = correct ? `is-ok` : `is-err`;
+      html += `<div class="explain-box ` + boxCls + `">`;
+      html += `<div class="explain-title"><span>Đáp án gợi ý: ` + escapeHtml(q.prefix + ` ` + q.accepted[0]) + `</span><button type="button" class="btn btn-secondary btn-sm" onclick="retryQuestion('` + q.id + `')">Làm lại</button></div>`;
+      html += `<div>` + escapeHtml(q.explain) + `</div></div>`;
+    }
+    html += `</div>`;
+  }
+
+  html += `</article>`;
+  return html;
+}
+
+function renderActiveSection() {
+  const sec = SECTION_MAP[appState.activeSectionId] || SECTIONS[0];
+  const stats = computeStats();
+  const sStat = stats.bySec[sec.id];
+
+  const pillEl = document.getElementById(`sec-major-pill`);
+  const metaEl = document.getElementById(`sec-progress-meta`);
+  const titleEl = document.getElementById(`sec-title`);
+  const descEl = document.getElementById(`sec-instruction`);
+  const gradeBtn = document.getElementById(`grade-section-btn`);
+  const container = document.getElementById(`questions-container`);
+
+  if (pillEl) pillEl.textContent = sec.major;
+  if (metaEl) metaEl.textContent = sStat.done + ` / ` + sStat.total + ` câu đã hoàn thành · Đúng ` + sStat.correct + ` câu`;
+  if (titleEl) titleEl.textContent = sec.title;
+  if (descEl) descEl.textContent = sec.desc;
+  if (gradeBtn) {
+    gradeBtn.style.display = (appState.prefs.mode === `exam` && sec.type !== `write`) ? `inline-flex` : `none`;
+  }
+
+  if (container) {
+    let html = ``;
+    if (sec.type === `passage_mcq`) {
+      let visibleCount = 0;
+      sec.passages.forEach(function(p) {
+        const visibleQs = p.qIds.map(function(id) { return Q_BY_ID[id]; }).filter(shouldShowQuestion);
+        if (visibleQs.length === 0) return;
+        visibleCount += visibleQs.length;
+        html += `<div class="passage-card"><h3 class="passage-title">` + escapeHtml(p.title) + `</h3><div class="passage-body">` + escapeHtml(p.text) + `</div></div>`;
+        visibleQs.forEach(function(q) { html += renderQuestionCard(q); });
+      });
+      if (visibleCount === 0) {
+        html = `<div class="panel-card">Không có câu hỏi nào khớp với bộ lọc hiện tại trong mục này. Hãy chọn bộ lọc "Tất cả" để xem lại toàn bộ bài tập.</div>`;
+      }
+    } else {
+      const visibleQs = sec.qIds.map(function(id) { return Q_BY_ID[id]; }).filter(shouldShowQuestion);
+      if (visibleQs.length === 0) {
+        html = `<div class="panel-card">Không có câu hỏi nào khớp với bộ lọc hiện tại trong mục này. Hãy chọn bộ lọc "Tất cả" để xem lại toàn bộ bài tập.</div>`;
+      } else {
+        visibleQs.forEach(function(q) { html += renderQuestionCard(q); });
+      }
+    }
+    container.innerHTML = html;
+  }
+
+  // Filter buttons active state
+  document.querySelectorAll(`.chip-btn`).forEach(function(btn) {
+    btn.classList.toggle(`is-active`, btn.dataset.filter === appState.filter);
+  });
+
+  // Pager
+  const idx = SECTIONS.findIndex(function(s) { return s.id === sec.id; });
+  const prevBtn = document.getElementById(`prev-sec-btn`);
+  const nextBtn = document.getElementById(`next-sec-btn`);
+  const pagerInfo = document.getElementById(`pager-info`);
+  if (prevBtn) prevBtn.disabled = idx <= 0;
+  if (nextBtn) nextBtn.disabled = idx >= SECTIONS.length - 1;
+  if (pagerInfo) pagerInfo.textContent = `Mục ` + (idx + 1) + ` / ` + SECTIONS.length;
+}
+
+function renderAll() {
+  renderSidebarAndKpis();
+  renderActiveSection();
+}
+
+// === CÁC HÀM TƯƠNG TÁC (HOISTED) ===
+function selectSection(secId) {
+  appState.activeSectionId = secId;
+  renderAll();
+  scheduleSave();
+  window.scrollTo({ top: 0, behavior: `smooth` });
+}
+
+function navigateSection(delta) {
+  const idx = SECTIONS.findIndex(function(s) { return s.id === appState.activeSectionId; });
+  const nextIdx = idx + delta;
+  if (nextIdx >= 0 && nextIdx < SECTIONS.length) {
+    selectSection(SECTIONS[nextIdx].id);
+  }
+}
+
+function setQuestionFilter(f) {
+  appState.filter = f;
+  renderActiveSection();
+  scheduleSave();
+}
+
+function selectMcqOption(qId, optIdx) {
+  appState.answers[qId] = optIdx;
+  if (appState.prefs.mode === `instant`) {
+    appState.checked[qId] = true;
+  }
+  renderAll();
+  scheduleSave();
+}
+
+function onWriteInput(qId, val) {
+  appState.answers[qId] = val;
+  scheduleSave();
+}
+
+function onWriteKeyDown(ev, qId) {
+  if (ev.key === `Enter`) {
+    ev.preventDefault();
+    checkWriteQuestion(qId);
+  }
+}
+
+function checkWriteQuestion(qId) {
+  const input = document.getElementById(`winput-` + qId);
+  if (input) appState.answers[qId] = input.value;
+  if (!appState.answers[qId] || !String(appState.answers[qId]).trim()) return;
+  appState.checked[qId] = true;
+  renderAll();
+  scheduleSave();
+}
+
+function toggleHint(qId) {
+  const el = document.getElementById(`hint-` + qId);
+  if (el) el.classList.toggle(`is-visible`);
+}
+
+function retryQuestion(qId) {
+  delete appState.answers[qId];
+  delete appState.checked[qId];
+  renderAll();
+  scheduleSave();
+}
+
+function gradeCurrentSection() {
+  const sec = SECTION_MAP[appState.activeSectionId];
+  if (!sec) return;
+  sec.qIds.forEach(function(qId) {
+    const q = Q_BY_ID[qId];
+    if (q.kind === `mcq` && typeof appState.answers[qId] === `number`) {
+      appState.checked[qId] = true;
+    }
+  });
+  renderAll();
+  scheduleSave();
+}
+
+function onStudentInfoChange() {
+  const nEl = document.getElementById(`student-name`);
+  const cEl = document.getElementById(`student-class`);
+  if (nEl) appState.studentName = nEl.value;
+  if (cEl) appState.studentClass = cEl.value;
+  const notice = document.getElementById(`export-notice`);
+  if (notice) notice.classList.remove(`is-visible`);
+  scheduleSave();
+}
+
+function applyPrefsToDom() {
+  document.body.classList.remove(`font-sm`, `font-md`, `font-lg`);
+  document.body.classList.add(`font-` + (appState.prefs.font || `md`));
+  const modeEl = document.getElementById(`pref-mode`);
+  const fontEl = document.getElementById(`pref-font`);
+  const goalEl = document.getElementById(`pref-goal`);
+  const hintsEl = document.getElementById(`pref-hints`);
+  if (modeEl) modeEl.value = appState.prefs.mode;
+  if (fontEl) fontEl.value = appState.prefs.font;
+  if (goalEl) goalEl.value = appState.prefs.goal;
+  if (hintsEl) hintsEl.checked = !!appState.prefs.hints;
+}
+
+function onPrefChange() {
+  const modeEl = document.getElementById(`pref-mode`);
+  const fontEl = document.getElementById(`pref-font`);
+  const goalEl = document.getElementById(`pref-goal`);
+  const hintsEl = document.getElementById(`pref-hints`);
+  if (modeEl) appState.prefs.mode = modeEl.value;
+  if (fontEl) appState.prefs.font = fontEl.value;
+  if (goalEl) appState.prefs.goal = Math.min(100, Math.max(10, Number(goalEl.value) || 80));
+  if (hintsEl) appState.prefs.hints = hintsEl.checked;
+  applyPrefsToDom();
+  renderAll();
+  scheduleSave();
+}
+
+function resetProgress(btn) {
+  if (btn.dataset.armed !== `true`) {
+    btn.dataset.armed = `true`;
+    btn.textContent = `Bấm lần nữa để xác nhận xóa`;
+    setTimeout(function() {
+      if (btn.dataset.armed === `true`) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `Xóa toàn bộ bài làm`;
+      }
+    }, 4000);
+    return;
+  }
+  btn.dataset.armed = `false`;
+  btn.textContent = `Xóa toàn bộ bài làm`;
+  appState.answers = {};
+  appState.checked = {};
+  renderAll();
+  scheduleSave();
+}
+
+function toggleMobileToc() {
+  const sb = document.getElementById(`sidebar`);
+  if (sb) sb.classList.toggle(`is-collapsed-mobile`);
+}
+
+function csvCell(val) {
+  const s = String(val == null ? `` : val).replace(/"/g, `""`);
+  return `"` + s + `"`;
+}
+
+function exportExcelReport() {
+  const name = (appState.studentName || ``).trim();
+  const notice = document.getElementById(`export-notice`);
+  if (!name) {
+    if (notice) {
+      notice.textContent = `Vui lòng nhập Họ và tên học sinh trước khi tải file kết quả.`;
+      notice.classList.add(`is-visible`);
+    }
+    const nameInput = document.getElementById(`student-name`);
+    if (nameInput) nameInput.focus();
+    return;
+  }
+  if (notice) notice.classList.remove(`is-visible`);
+
+  const stats = computeStats();
+  const lines = [];
+  const nowStr = new Date().toLocaleString(`vi-VN`);
+
+  lines.push([`ÔN TẬP HỌC KỲ 1 – Tiếng Anh lớp 7`].map(csvCell).join(`,`));
+  lines.push([`Giáo viên`, `Mr. Althenstan Tran`].map(csvCell).join(`,`));
+  lines.push([`Học sinh`, name, `Lớp`, appState.studentClass || `Chưa nhập`, `Thời gian xuất`, nowStr].map(csvCell).join(`,`));
+  lines.push([`Tổng câu đã làm`, stats.done + `/` + stats.total, `Tổng câu đúng`, stats.correct, `Điểm quy đổi (thang 10)`, stats.total > 0 ? ((stats.correct / stats.total) * 10).toFixed(2) : `0.00`].map(csvCell).join(`,`));
+  lines.push(``);
+
+  lines.push([`TỔNG HỢP KẾT QUẢ THEO MỤC LỚN`].map(csvCell).join(`,`));
+  lines.push([`Mục lớn`, `Tổng số câu`, `Số câu đã làm`, `Số câu đúng`, `Số câu sai`, `Tỷ lệ đúng (%)`, `Điểm quy đổi (thang 10)`].map(csvCell).join(`,`));
+  Object.keys(stats.byMajor).forEach(function(maj) {
+    const m = stats.byMajor[maj];
+    const wrong = m.done - m.correct;
+    const pct = m.total > 0 ? ((m.correct / m.total) * 100).toFixed(1) : `0.0`;
+    const pt10 = m.total > 0 ? ((m.correct / m.total) * 10).toFixed(2) : `0.00`;
+    lines.push([maj, m.total, m.done, m.correct, wrong, pct + `%`, pt10].map(csvCell).join(`,`));
+  });
+  lines.push(``);
+
+  lines.push([`CHI TIẾT THEO TỪNG MỤC NHỎ`].map(csvCell).join(`,`));
+  lines.push([`Mục lớn`, `Mục nhỏ`, `Tổng số câu`, `Đã làm`, `Đúng`, `Sai`, `Tỷ lệ đúng (%)`].map(csvCell).join(`,`));
+  SECTIONS.forEach(function(sec) {
+    const s = stats.bySec[sec.id];
+    const pct = s.total > 0 ? ((s.correct / s.total) * 100).toFixed(1) : `0.0`;
+    lines.push([sec.major, sec.short, s.total, s.done, s.correct, s.done - s.correct, pct + `%`].map(csvCell).join(`,`));
+  });
+  lines.push(``);
+
+  lines.push([`CHI TIẾT TỪNG CÂU HỎI`].map(csvCell).join(`,`));
+  lines.push([`Mục lớn`, `Mục nhỏ`, `Câu`, `Bài làm học sinh`, `Đáp án đúng`, `Trạng thái`].map(csvCell).join(`,`));
+  const letters = [`A`, `B`, `C`, `D`];
+  ALL_QUESTIONS.forEach(function(q) {
+    const answered = isQuestionAnswered(q);
+    const correct = isQuestionCorrect(q);
+    let stuAns = `Chưa làm`;
+    let rightAns = ``;
+    if (q.kind === `mcq`) {
+      rightAns = letters[q.answer];
+      if (typeof appState.answers[q.id] === `number`) {
+        stuAns = letters[appState.answers[q.id]];
+      }
+    } else {
+      rightAns = q.prefix + ` ` + q.accepted[0];
+      if (appState.answers[q.id]) stuAns = q.prefix + ` ` + appState.answers[q.id];
+    }
+    const status = answered ? (correct ? `Đúng` : `Sai`) : `Chưa làm`;
+    lines.push([q.major, q.secShort, q.labelNum || q.num, stuAns, rightAns, status].map(csvCell).join(`,`));
+  });
+
+  const csvContent = `\uFEFF` + lines.join(`\r\n`);
+  const safeName = name.replace(/[^a-zA-Z0-9\u00C0-\u024F\u1E00-\u1EFF_-]+/g, `_`);
+  const filename = `Ket_qua_On_tap_HK1_TA7_` + safeName + `.csv`;
+
+  if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+    window.notebookAppApi.triggerFileDownload({
+      content: csvContent,
+      contentType: `text/csv`,
+      encoding: `UTF-8`,
+      filename: filename
+    });
+  } else {
+    const blob = new Blob([csvContent], { type: `text/csv;charset=utf-8;` });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement(`a`);
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }
+}
+
+// === KHỞI TẠO ===
+async function initApp() {
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+      const saved = await window.notebookAppApi.getAppState();
+      if (saved && typeof saved === `object`) {
+        appState = Object.assign({}, appState, saved);
+        if (saved.prefs) appState.prefs = Object.assign({}, appState.prefs, saved.prefs);
+        if (saved.answers) appState.answers = saved.answers;
+        if (saved.checked) appState.checked = saved.checked;
+      }
+    }
+  } catch (e) {}
+
+  const nEl = document.getElementById(`student-name`);
+  const cEl = document.getElementById(`student-class`);
+  if (nEl) nEl.value = appState.studentName || ``;
+  if (cEl) cEl.value = appState.studentClass || ``;
+
+  applyPrefsToDom();
+  renderAll();
+
+  if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+    window.notebookAppApi.notifyAppReady();
+  }
+}
+
+document.addEventListener(`DOMContentLoaded`, initApp);
+</script>
+</body>
+</html>
